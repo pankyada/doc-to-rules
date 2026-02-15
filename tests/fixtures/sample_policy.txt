@@ -1,0 +1,75 @@
+Australian Privacy Principles (APP) - Summary Extract
+
+Part 1 - Consideration of personal information privacy
+
+APP 1 - Open and transparent management of personal information
+
+1.1 An APP entity must take reasonable steps to implement practices, procedures and
+systems that ensure compliance with the APPs and any binding registered APP code.
+
+1.2 An APP entity must have a clearly expressed and up-to-date privacy policy about
+the management of personal information.
+
+APP 3 - Collection of solicited personal information
+
+3.1 An APP entity must not collect personal information unless the information is
+reasonably necessary for one or more of the entity's functions or activities.
+
+3.2 An APP entity must not collect sensitive information about an individual unless
+the individual consents to the collection and the information is reasonably necessary
+for one or more of the entity's functions or activities.
+
+3.5 An APP entity must collect personal information only by lawful and fair means.
+
+APP 6 - Use or disclosure of personal information
+
+6.1 If an APP entity holds personal information about an individual that was collected
+for a particular purpose (the primary purpose), the entity must not use or disclose
+the information for another purpose (the secondary purpose) unless:
+(a) the individual has consented to the use or disclosure; or
+(b) the individual would reasonably expect the entity to use or disclose the information
+for the secondary purpose.
+
+6.2 An organisation that holds personal information must not use or disclose that
+information for the purpose of direct marketing unless an exception applies.
+
+APP 8 - Cross-border disclosure of personal information
+
+8.1 Before an APP entity discloses personal information about an individual to a person
+who is not in Australia or an external Territory, the entity must take reasonable steps
+to ensure that the overseas recipient does not breach the APPs in relation to the information.
+
+8.2 The entity is accountable for any acts done, or practices engaged in, by the overseas
+recipient in relation to the information that would breach the APPs.
+
+APP 11 - Security of personal information
+
+11.1 An APP entity must take reasonable steps to protect personal information it holds
+from misuse, interference and loss, and from unauthorised access, modification or disclosure.
+
+11.2 If an APP entity holds personal information and the entity no longer needs the
+information for any purpose for which the information may be used or disclosed under
+the APPs, the entity must take reasonable steps to destroy the information or to ensure
+that the information is de-identified.
+
+Part 2 - Notifiable Data Breaches scheme
+
+Section 26WA - Eligible data breaches
+
+26WA(1) An eligible data breach occurs if there is unauthorised access to, or unauthorised
+disclosure of, personal information held by an entity, and a reasonable person would
+conclude that the access or disclosure would be likely to result in serious harm to any
+of the individuals to whom the information relates.
+
+Section 26WB - Assessment of suspected eligible data breach
+
+26WB(2) If an entity has reasonable grounds to suspect that there may have been an eligible
+data breach, the entity must carry out a reasonable and expeditious assessment of whether
+there are reasonable grounds to believe that the relevant circumstances amount to an
+eligible data breach.
+
+Section 26WK - Notification to the Commissioner
+
+26WK(1) If an entity has reasonable grounds to believe that there has been an eligible
+data breach, the entity must, as soon as practicable, notify the Information Commissioner
+and include a statement about the breach.
