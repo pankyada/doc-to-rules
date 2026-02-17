@@ -1,0 +1,14 @@
+{
+  "source_file": "/Users/pankajkumaryadav/Desktop/development/CBA/tests/fixtures/sample_policy.txt",
+  "source_mtime": 1771136242.5685105,
+  "created_at": "2026-02-15T09:04:19.015944+00:00",
+  "updated_at": "2026-02-15T09:04:41.673994+00:00",
+  "stages": {
+    "ingest": {
+      "status": "completed",
+      "saved_at": "2026-02-15T09:04:41.673644+00:00",
+      "summary": "chunks=13",
+      "path": "/Users/pankajkumaryadav/Desktop/development/CBA/output/checkpoints/sample_policy/ingest.json"
+    }
+  }
+}

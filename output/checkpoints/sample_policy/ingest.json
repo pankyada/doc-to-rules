@@ -1,0 +1,203 @@
+{
+  "meta": {
+    "stage": "ingest",
+    "saved_at": "2026-02-15T09:04:41.673644+00:00",
+    "source_file": "/Users/pankajkumaryadav/Desktop/development/CBA/tests/fixtures/sample_policy.txt",
+    "source_mtime": 1771136242.5685105,
+    "summary": "chunks=13"
+  },
+  "data": {
+    "source_meta": {
+      "filename": "sample_policy.txt",
+      "format": "txt",
+      "title": "Sample Policy",
+      "jurisdiction": null,
+      "effective_date": null
+    },
+    "full_text": "Australian Privacy Principles (APP) - Summary Extract\n\nPart 1 - Consideration of personal information privacy\n\nAPP 1 - Open and transparent management of personal information\n\n1.1 An APP entity must take reasonable steps to implement practices, procedures and\nsystems that ensure compliance with the APPs and any binding registered APP code.\n\n1.2 An APP entity must have a clearly expressed and up-to-date privacy policy about\nthe management of personal information.\n\nAPP 3 - Collection of solicited personal information\n\n3.1 An APP entity must not collect personal information unless the information is\nreasonably necessary for one or more of the entity's functions or activities.\n\n3.2 An APP entity must not collect sensitive information about an individual unless\nthe individual consents to the collection and the information is reasonably necessary\nfor one or more of the entity's functions or activities.\n\n3.5 An APP entity must collect personal information only by lawful and fair means.\n\nAPP 6 - Use or disclosure of personal information\n\n6.1 If an APP entity holds personal information about an individual that was collected\nfor a particular purpose (the primary purpose), the entity must not use or disclose\nthe information for another purpose (the secondary purpose) unless:\n(a) the individual has consented to the use or disclosure; or\n(b) the individual would reasonably expect the entity to use or disclose the information\nfor the secondary purpose.\n\n6.2 An organisation that holds personal information must not use or disclose that\ninformation for the purpose of direct marketing unless an exception applies.\n\nAPP 8 - Cross-border disclosure of personal information\n\n8.1 Before an APP entity discloses personal information about an individual to a person\nwho is not in Australia or an external Territory, the entity must take reasonable steps\nto ensure that the overseas recipient does not breach the APPs in relation to the information.\n\n8.2 The entity is accountable for any acts done, or practices engaged in, by the overseas\nrecipient in relation to the information that would breach the APPs.\n\nAPP 11 - Security of personal information\n\n11.1 An APP entity must take reasonable steps to protect personal information it holds\nfrom misuse, interference and loss, and from unauthorised access, modification or disclosure.\n\n11.2 If an APP entity holds personal information and the entity no longer needs the\ninformation for any purpose for which the information may be used or disclosed under\nthe APPs, the entity must take reasonable steps to destroy the information or to ensure\nthat the information is de-identified.\n\nPart 2 - Notifiable Data Breaches scheme\n\nSection 26WA - Eligible data breaches\n\n26WA(1) An eligible data breach occurs if there is unauthorised access to, or unauthorised\ndisclosure of, personal information held by an entity, and a reasonable person would\nconclude that the access or disclosure would be likely to result in serious harm to any\nof the individuals to whom the information relates.\n\nSection 26WB - Assessment of suspected eligible data breach\n\n26WB(2) If an entity has reasonable grounds to suspect that there may have been an eligible\ndata breach, the entity must carry out a reasonable and expeditious assessment of whether\nthere are reasonable grounds to believe that the relevant circumstances amount to an\neligible data breach.\n\nSection 26WK - Notification to the Commissioner\n\n26WK(1) If an entity has reasonable grounds to believe that there has been an eligible\ndata breach, the entity must, as soon as practicable, notify the Information Commissioner\nand include a statement about the breach.\n",
+    "chunks": [
+      {
+        "chunk_id": "sample_policy.txt::chunk_3",
+        "chunk_index": 3,
+        "text": "1.1 An APP entity must take reasonable steps to implement practices, procedures and\nsystems that ensure compliance with the APPs and any binding registered APP code.",
+        "source": {
+          "filename": "sample_policy.txt",
+          "format": "txt",
+          "title": "Sample Policy",
+          "jurisdiction": null,
+          "effective_date": null
+        },
+        "char_start": 176,
+        "char_end": 341
+      },
+      {
+        "chunk_id": "sample_policy.txt::chunk_4",
+        "chunk_index": 4,
+        "text": "1.2 An APP entity must have a clearly expressed and up-to-date privacy policy about\nthe management of personal information.",
+        "source": {
+          "filename": "sample_policy.txt",
+          "format": "txt",
+          "title": "Sample Policy",
+          "jurisdiction": null,
+          "effective_date": null
+        },
+        "char_start": 343,
+        "char_end": 466
+      },
+      {
+        "chunk_id": "sample_policy.txt::chunk_6",
+        "chunk_index": 6,
+        "text": "3.1 An APP entity must not collect personal information unless the information is\nreasonably necessary for one or more of the entity's functions or activities.",
+        "source": {
+          "filename": "sample_policy.txt",
+          "format": "txt",
+          "title": "Sample Policy",
+          "jurisdiction": null,
+          "effective_date": null
+        },
+        "char_start": 522,
+        "char_end": 681
+      },
+      {
+        "chunk_id": "sample_policy.txt::chunk_7",
+        "chunk_index": 7,
+        "text": "3.2 An APP entity must not collect sensitive information about an individual unless\nthe individual consents to the collection and the information is reasonably necessary\nfor one or more of the entity's functions or activities.",
+        "source": {
+          "filename": "sample_policy.txt",
+          "format": "txt",
+          "title": "Sample Policy",
+          "jurisdiction": null,
+          "effective_date": null
+        },
+        "char_start": 683,
+        "char_end": 909
+      },
+      {
+        "chunk_id": "sample_policy.txt::chunk_10",
+        "chunk_index": 10,
+        "text": "6.1 If an APP entity holds personal information about an individual that was collected\nfor a particular purpose (the primary purpose), the entity must not use or disclose\nthe information for another purpose (the secondary purpose) unless:\n(a) the individual has consented to the use or disclosure; or\n(b) the individual would reasonably expect the entity to use or disclose the information\nfor the secondary purpose.",
+        "source": {
+          "filename": "sample_policy.txt",
+          "format": "txt",
+          "title": "Sample Policy",
+          "jurisdiction": null,
+          "effective_date": null
+        },
+        "char_start": 1046,
+        "char_end": 1462
+      },
+      {
+        "chunk_id": "sample_policy.txt::chunk_11",
+        "chunk_index": 11,
+        "text": "6.2 An organisation that holds personal information must not use or disclose that\ninformation for the purpose of direct marketing unless an exception applies.",
+        "source": {
+          "filename": "sample_policy.txt",
+          "format": "txt",
+          "title": "Sample Policy",
+          "jurisdiction": null,
+          "effective_date": null
+        },
+        "char_start": 1464,
+        "char_end": 1622
+      },
+      {
+        "chunk_id": "sample_policy.txt::chunk_13",
+        "chunk_index": 13,
+        "text": "8.1 Before an APP entity discloses personal information about an individual to a person\nwho is not in Australia or an external Territory, the entity must take reasonable steps\nto ensure that the overseas recipient does not breach the APPs in relation to the information.",
+        "source": {
+          "filename": "sample_policy.txt",
+          "format": "txt",
+          "title": "Sample Policy",
+          "jurisdiction": null,
+          "effective_date": null
+        },
+        "char_start": 1681,
+        "char_end": 1951
+      },
+      {
+        "chunk_id": "sample_policy.txt::chunk_14",
+        "chunk_index": 14,
+        "text": "8.2 The entity is accountable for any acts done, or practices engaged in, by the overseas\nrecipient in relation to the information that would breach the APPs.",
+        "source": {
+          "filename": "sample_policy.txt",
+          "format": "txt",
+          "title": "Sample Policy",
+          "jurisdiction": null,
+          "effective_date": null
+        },
+        "char_start": 1953,
+        "char_end": 2111
+      },
+      {
+        "chunk_id": "sample_policy.txt::chunk_16",
+        "chunk_index": 16,
+        "text": "11.1 An APP entity must take reasonable steps to protect personal information it holds\nfrom misuse, interference and loss, and from unauthorised access, modification or disclosure.",
+        "source": {
+          "filename": "sample_policy.txt",
+          "format": "txt",
+          "title": "Sample Policy",
+          "jurisdiction": null,
+          "effective_date": null
+        },
+        "char_start": 2156,
+        "char_end": 2336
+      },
+      {
+        "chunk_id": "sample_policy.txt::chunk_17",
+        "chunk_index": 17,
+        "text": "11.2 If an APP entity holds personal information and the entity no longer needs the\ninformation for any purpose for which the information may be used or disclosed under\nthe APPs, the entity must take reasonable steps to destroy the information or to ensure\nthat the information is de-identified.",
+        "source": {
+          "filename": "sample_policy.txt",
+          "format": "txt",
+          "title": "Sample Policy",
+          "jurisdiction": null,
+          "effective_date": null
+        },
+        "char_start": 2338,
+        "char_end": 2633
+      },
+      {
+        "chunk_id": "sample_policy.txt::chunk_19",
+        "chunk_index": 19,
+        "text": "Section 26WA - Eligible data breaches\n\n26WA(1) An eligible data breach occurs if there is unauthorised access to, or unauthorised\ndisclosure of, personal information held by an entity, and a reasonable person would\nconclude that the access or disclosure would be likely to result in serious harm to any\nof the individuals to whom the information relates.",
+        "source": {
+          "filename": "sample_policy.txt",
+          "format": "txt",
+          "title": "Sample Policy",
+          "jurisdiction": null,
+          "effective_date": null
+        },
+        "char_start": 2677,
+        "char_end": 3031
+      },
+      {
+        "chunk_id": "sample_policy.txt::chunk_20",
+        "chunk_index": 20,
+        "text": "Section 26WB - Assessment of suspected eligible data breach\n\n26WB(2) If an entity has reasonable grounds to suspect that there may have been an eligible\ndata breach, the entity must carry out a reasonable and expeditious assessment of whether\nthere are reasonable grounds to believe that the relevant circumstances amount to an\neligible data breach.",
+        "source": {
+          "filename": "sample_policy.txt",
+          "format": "txt",
+          "title": "Sample Policy",
+          "jurisdiction": null,
+          "effective_date": null
+        },
+        "char_start": 3033,
+        "char_end": 3382
+      },
+      {
+        "chunk_id": "sample_policy.txt::chunk_21",
+        "chunk_index": 21,
+        "text": "Section 26WK - Notification to the Commissioner\n\n26WK(1) If an entity has reasonable grounds to believe that there has been an eligible\ndata breach, the entity must, as soon as practicable, notify the Information Commissioner\nand include a statement about the breach.",
+        "source": {
+          "filename": "sample_policy.txt",
+          "format": "txt",
+          "title": "Sample Policy",
+          "jurisdiction": null,
+          "effective_date": null
+        },
+        "char_start": 3384,
+        "char_end": 3651
+      }
+    ]
+  }
+}

@@ -1,0 +1,577 @@
+@prefix ex: <http://org.example/risk#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+
+ex:RULE_001 a ex:ProceduralRule ;
+    rdfs:label "Implement personal information security controls" ;
+    ex:appliesToRisk ex:PrivacyRisk ;
+    ex:derivedFrom ex:11_8,
+        ex:1_7__see_also_Chapter_11__APP_11__ .
+
+ex:RULE_002 a ex:ProceduralRule ;
+    rdfs:label "If destruction impossible, de-identify or put beyond use" ;
+    ex:appliesToRisk ex:PrivacyRisk ;
+    ex:derivedFrom ex:APP_11_2,
+        ex:Paragraph_11_38 .
+
+ex:RULE_003 a ex:ProceduralRule ;
+    rdfs:label "Assess and act on correction requests" ;
+    ex:appliesToRisk ex:PrivacyRisk ;
+    ex:derivedFrom ex:APP_13_1__APP_Guidelines_paras_13_43_13_48_referenced_ .
+
+ex:RULE_004 a ex:ProceduralRule ;
+    rdfs:label "Safeguard beyond-use personal information" ;
+    ex:appliesToRisk ex:PrivacyRisk ;
+    ex:derivedFrom ex:11_39 .
+
+ex:RULE_005 a ex:ProceduralRule ;
+    rdfs:label "Implement privacy governance to comply with APPs" ;
+    ex:appliesToRisk ex:PrivacyRisk ;
+    ex:derivedFrom ex:11_8,
+        ex:1_6,
+        ex:APP_1,
+        ex:APP_1_2 .
+
+ex:RULE_006 a ex:ProceduralRule ;
+    rdfs:label "Consent or legal basis for incentivised PI collection/disclosure" ;
+    ex:appliesToRisk ex:PrivacyRisk ;
+    ex:derivedFrom ex:Privacy_Act_s_6D__exception_described_ .
+
+ex:RULE_007 a ex:ProceduralRule ;
+    rdfs:label "Handle credit information per Privacy Act Part IIIA" ;
+    ex:appliesToRisk ex:PrivacyRisk ;
+    ex:derivedFrom ex:Privacy_Act_Part_IIIA .
+
+ex:RULE_008 a ex:ProceduralRule ;
+    rdfs:label "Irretrievably destroy beyond-use personal information when possible" ;
+    ex:appliesToRisk ex:PrivacyRisk ;
+    ex:derivedFrom ex:11_39 .
+
+ex:RULE_009 a ex:ProceduralRule ;
+    rdfs:label "Tailor electronic destruction steps to storage hardware" ;
+    ex:appliesToRisk ex:PrivacyRisk ;
+    ex:derivedFrom ex:APP_11__APP_Guidelines_Chapter_11_ .
+
+ex:RULE_010 a ex:ProceduralRule ;
+    rdfs:label "Correct personal information or notify refusal" ;
+    ex:appliesToRisk ex:PrivacyRisk ;
+    ex:derivedFrom ex:APP_13 .
+
+ex:RULE_011 a ex:ProceduralRule ;
+    rdfs:label "Destroy or de-identify unneeded personal information" ;
+    ex:appliesToRisk ex:PrivacyRisk ;
+    ex:derivedFrom ex:APP_11,
+        ex:APP_11_2,
+        ex:APP_11_28,
+        ex:APP_11_2__Guidelines_11_3_,
+        ex:APP_11__Chapter_11_ .
+
+ex:RULE_012 a ex:ProceduralRule ;
+    rdfs:label "Respond to access requests promptly with outcome" ;
+    ex:appliesToRisk ex:PrivacyRisk ;
+    ex:derivedFrom ex:APP_12_4_a__ii_ .
+
+ex:RULE_013 a ex:ProceduralRule ;
+    rdfs:label "Respond to correction requests within 30 days" ;
+    ex:appliesToRisk ex:PrivacyRisk ;
+    ex:derivedFrom ex:APP_13_5 .
+
+ex:RULE_014 a ex:ProceduralRule ;
+    rdfs:label "Consider security when destroying or de-identifying PI" ;
+    ex:appliesToRisk ex:PrivacyRisk ;
+    ex:derivedFrom ex:11_9 .
+
+ex:RULE_015 a ex:ProceduralRule ;
+    rdfs:label "Do not infer consent from silence" ;
+    ex:appliesToRisk ex:PrivacyRisk ;
+    ex:derivedFrom ex:B_39 .
+
+ex:RULE_016 a ex:ProceduralRule ;
+    rdfs:label "Increase due diligence for overseas recipients with weak safeguards" ;
+    ex:appliesToRisk ex:PrivacyRisk ;
+    ex:derivedFrom ex:APP_8_1__Guidelines_8_17_ .
+
+ex:RULE_017 a ex:ProceduralRule ;
+    rdfs:label "Prevent employee unauthorised personal information disclosure" ;
+    ex:appliesToRisk ex:PrivacyRisk ;
+    ex:derivedFrom ex:s_8_1_ .
+
+ex:RULE_018 a ex:ProceduralRule ;
+    rdfs:label "Tailor personal data destruction to storage medium" ;
+    ex:appliesToRisk ex:PrivacyRisk ;
+    ex:derivedFrom ex:11_36 .
+
+ex:RULE_019 a ex:ProceduralRule ;
+    rdfs:label "Implement access controls with logs and audit trails" ;
+    ex:appliesToRisk ex:PrivacyRisk ;
+    ex:derivedFrom ex:11_39 .
+
+ex:RULE_020 a ex:ProceduralRule ;
+    rdfs:label "Assess whether de-identification is appropriate" ;
+    ex:appliesToRisk ex:PrivacyRisk ;
+    ex:derivedFrom ex:APP_11_2__Guidelines_11_42_ .
+
+ex:RULE_021 a ex:ProceduralRule ;
+    rdfs:label "Assess information security before and during PI handling" ;
+    ex:appliesToRisk ex:PrivacyRisk ;
+    ex:derivedFrom ex:11_9 .
+
+ex:RULE_022 a ex:ProceduralRule ;
+    rdfs:label "Take reasonable steps to secure personal information held" ;
+    ex:appliesToRisk ex:PrivacyRisk ;
+    ex:derivedFrom ex:10_6,
+        ex:APP_11,
+        ex:APP_11_1 .
+
+ex:RULE_023 a ex:ProceduralRule ;
+    rdfs:label "Verify third-party destruction or de-identification completed" ;
+    ex:appliesToRisk ex:PrivacyRisk ;
+    ex:derivedFrom ex:11_45,
+        ex:APP_11_2 .
+
+ex:RULE_024 a ex:ProceduralRule ;
+    rdfs:label "Assess impracticability before secondary use or disclosure" ;
+    ex:appliesToRisk ex:PrivacyRisk ;
+    ex:derivedFrom ex:7_26,
+        ex:s_16A_1___Item_1 .
+
+ex:RULE_025 a ex:ProceduralRule ;
+    rdfs:label "Secure personal information held by APP entity" ;
+    ex:appliesToRisk ex:PrivacyRisk ;
+    ex:derivedFrom ex:APP_11,
+        ex:B_144 .
+
+ex:RULE_026 a ex:ProceduralRule ;
+    rdfs:label "Meet APP 12 access request response time" ;
+    ex:appliesToRisk ex:PrivacyRisk ;
+    ex:derivedFrom ex:APP_12 .
+
+ex:RULE_027 a ex:ProceduralRule ;
+    rdfs:label "Audit and correct poor personal data quality" ;
+    ex:appliesToRisk ex:PrivacyRisk ;
+    ex:derivedFrom ex:10_8 .
+
+ex:RULE_028 a ex:ProceduralRule ;
+    rdfs:label "Meet APP 13 correction request response time" ;
+    ex:appliesToRisk ex:PrivacyRisk ;
+    ex:derivedFrom ex:APP_13__paras_13_63_13_64_ .
+
+ex:RULE_029 a ex:ComplianceRule ;
+    rdfs:label "Allow direct marketing only with consent" ;
+    ex:appliesToRisk ex:PrivacyRisk ;
+    ex:derivedFrom ex:APP_7__guidelines__para_7_23_referenced_ .
+
+ex:RULE_030 a ex:ComplianceRule ;
+    rdfs:label "Implement procedures to obtain and record consent" ;
+    ex:appliesToRisk ex:PrivacyRisk ;
+    ex:derivedFrom ex:B_42 .
+
+ex:RULE_031 a ex:ProceduralRule ;
+    rdfs:label "Do not treat third-party requests as compelled disclosure" ;
+    ex:appliesToRisk ex:PrivacyRisk ;
+    ex:derivedFrom ex:C_26 .
+
+ex:RULE_032 a ex:ProceduralRule ;
+    rdfs:label "Supervise staff handling personal information" ;
+    ex:appliesToRisk ex:PrivacyRisk ;
+    ex:derivedFrom ex:APP_1_2 .
+
+ex:RULE_033 a ex:ProceduralRule ;
+    rdfs:label "Obtain individual consent for third-party collection" ;
+    ex:appliesToRisk ex:PrivacyRisk ;
+    ex:derivedFrom ex:APP_3_6 .
+
+ex:RULE_034 a ex:ProceduralRule ;
+    rdfs:label "Meet conditions before using data for direct marketing" ;
+    ex:appliesToRisk ex:PrivacyRisk ;
+    ex:derivedFrom ex:APP_7_3 .
+
+ex:RULE_035 a ex:ProceduralRule ;
+    rdfs:label "Disclose overseas without APP 8.1 only under exceptions" ;
+    ex:appliesToRisk ex:PrivacyRisk ;
+    ex:derivedFrom ex:APP_8_1__s_16A_1__Item_1 .
+
+ex:RULE_036 a ex:ComplianceRule ;
+    rdfs:label "Limit overseas cloud provider PI handling by contract" ;
+    ex:appliesToRisk ex:PrivacyRisk ;
+    ex:derivedFrom ex:APP_8 .
+
+ex:RULE_037 a ex:ComplianceRule ;
+    rdfs:label "Require recipient breach response plan and notification mechanism" ;
+    ex:appliesToRisk ex:PrivacyRisk ;
+    ex:derivedFrom ex:Clause_11 .
+
+ex:RULE_038 a ex:ProceduralRule ;
+    rdfs:label "Obtain informed consent to bypass APP 8.1 overseas disclosure" ;
+    ex:appliesToRisk ex:PrivacyRisk ;
+    ex:derivedFrom ex:APP_8_2_b_ .
+
+ex:RULE_039 a ex:ProceduralRule ;
+    rdfs:label "Do not rely on overseas authorisation to bypass APP 8.1" ;
+    ex:appliesToRisk ex:PrivacyRisk ;
+    ex:derivedFrom ex:APP_8_2_c_ .
+
+ex:RULE_040 a ex:ProceduralRule ;
+    rdfs:label "Take reasonable steps to secure personal information" ;
+    ex:appliesToRisk ex:PrivacyRisk ;
+    ex:derivedFrom ex:11_7 .
+
+ex:RULE_041 a ex:ProceduralRule ;
+    rdfs:label "Implement data breach prevention, detection, and response controls" ;
+    ex:appliesToRisk ex:PrivacyRisk ;
+    ex:derivedFrom ex:11_8 .
+
+ex:RULE_042 a ex:ProceduralRule ;
+    rdfs:label "Implement physical security to protect information assets" ;
+    ex:appliesToRisk ex:PrivacyRisk ;
+    ex:derivedFrom ex:11_8 .
+
+ex:RULE_043 a ex:ProceduralRule ;
+    rdfs:label "De-identify personal information when appropriate" ;
+    ex:appliesToRisk ex:PrivacyRisk ;
+    ex:derivedFrom ex:Paragraph_11_38 .
+
+ex:RULE_044 a ex:ProceduralRule ;
+    rdfs:label "Search controlled records upon correction request" ;
+    ex:appliesToRisk ex:PrivacyRisk ;
+    ex:derivedFrom ex:APP_13 .
+
+ex:RULE_045 a ex:ComplianceRule ;
+    rdfs:label "Explain additional information needed for correction requests" ;
+    ex:appliesToRisk ex:PrivacyRisk ;
+    ex:derivedFrom ex:APP_13__APP_Guidelines_Chapter_13_ .
+
+ex:RULE_046 a ex:ProceduralRule ;
+    rdfs:label "Permit correction request to third-party holder" ;
+    ex:appliesToRisk ex:PrivacyRisk ;
+    ex:derivedFrom ex:APP_13__APP_Guidelines_Ch_13_ .
+
+ex:RULE_047 a ex:ComplianceRule ;
+    rdfs:label "Explain reasons for refusing correction request" ;
+    ex:appliesToRisk ex:PrivacyRisk ;
+    ex:derivedFrom ex:APP_13__APP_Guidelines__Ch_13_ .
+
+ex:RULE_048 a ex:ProceduralRule ;
+    rdfs:label "Assess permissibility of retaining personal information" ;
+    ex:appliesToRisk ex:PrivacyRisk ;
+    ex:derivedFrom ex:APP_11 .
+
+ex:RULE_049 a ex:ProceduralRule ;
+    rdfs:label "Refuse anonymous access requests if impracticable" ;
+    ex:appliesToRisk ex:PrivacyRisk ;
+    ex:derivedFrom ex:APP_12__Guidelines___APP_2__referenced_ .
+
+ex:RULE_050 a ex:ProceduralRule ;
+    rdfs:label "Do not collect personal data for possible future use" ;
+    ex:appliesToRisk ex:PrivacyRisk ;
+    ex:derivedFrom ex:APP_3_2__guidelines_para_3_19_,
+        ex:APP_3__Guidelines_3_21_ .
+
+ex:RULE_051 a ex:ProceduralRule ;
+    rdfs:label "Start 30-day clock day after receiving request" ;
+    ex:appliesToRisk ex:PrivacyRisk ;
+    ex:derivedFrom ex:APP_12_4_a__i_,
+        ex:APP_13_5 .
+
+ex:RULE_052 a ex:ProceduralRule ;
+    rdfs:label "Do not mandate access or correction request procedures" ;
+    ex:appliesToRisk ex:PrivacyRisk ;
+    ex:derivedFrom ex:Chapter_12__APP_12_,
+        ex:Chapter_13__APP_13_ .
+
+ex:RULE_053 a ex:ProceduralRule ;
+    rdfs:label "Allow secondary use/disclosure only with individual consent" ;
+    ex:appliesToRisk ex:PrivacyRisk ;
+    ex:derivedFrom ex:APP_6_1_a_,
+        ex:APP_6__Key_points_,
+        ex:Paragraph_6_15 .
+
+ex:RULE_054 a ex:ProceduralRule ;
+    rdfs:label "Exempt Commonwealth records from destroy or de-identify duty" ;
+    ex:appliesToRisk ex:PrivacyRisk ;
+    ex:derivedFrom ex:11_24,
+        ex:APP_11_2__Guidelines_11_3_ .
+
+ex:RULE_055 a ex:ProceduralRule ;
+    rdfs:label "Comply with APP 12 minimum access requirements" ;
+    ex:appliesToRisk ex:PrivacyRisk ;
+    ex:derivedFrom ex:APP_12 .
+
+ex:RULE_056 a ex:ProceduralRule ;
+    rdfs:label "Verify authorised requester for APP 13 correction" ;
+    ex:appliesToRisk ex:PrivacyRisk ;
+    ex:derivedFrom ex:APP_13 .
+
+ex:RULE_057 a ex:ProceduralRule ;
+    rdfs:label "Review continued need for personal information" ;
+    ex:appliesToRisk ex:PrivacyRisk ;
+    ex:derivedFrom ex:APP_13__APP_11_2 .
+
+ex:RULE_058 a ex:ProceduralRule ;
+    rdfs:label "Confirm inaccuracy before correcting personal information" ;
+    ex:appliesToRisk ex:PrivacyRisk ;
+    ex:derivedFrom ex:APP_13__APP_Guidelines_paras_13_30_13_41_referenced_ .
+
+ex:RULE_059 a ex:ProceduralRule ;
+    rdfs:label "Permit personal data processing for distressed Australians overseas" ;
+    ex:appliesToRisk ex:PrivacyRisk ;
+    ex:derivedFrom ex:Permitted_general_situation__Arrangements_Order_ .
+
+ex:RULE_060 a ex:ProceduralRule ;
+    rdfs:label "Prohibit collecting personal data from found devices" ;
+    ex:appliesToRisk ex:PrivacyRisk ;
+    ex:derivedFrom ex:3_63 .
+
+ex:app_guidelines_july_2019_pdf a ex:PolicySource ;
+    rdfs:label "App Guidelines July 2019" ;
+    ex:hasClause ex:10_6,
+        ex:10_8,
+        ex:11_24,
+        ex:11_36,
+        ex:11_39,
+        ex:11_45,
+        ex:11_7,
+        ex:11_8,
+        ex:11_9,
+        ex:1_6,
+        ex:1_7__see_also_Chapter_11__APP_11__,
+        ex:3_63,
+        ex:7_26,
+        ex:APP_1,
+        ex:APP_11,
+        ex:APP_11_1,
+        ex:APP_11_2,
+        ex:APP_11_28,
+        ex:APP_11_2__Guidelines_11_3_,
+        ex:APP_11_2__Guidelines_11_42_,
+        ex:APP_11__APP_Guidelines_Chapter_11_,
+        ex:APP_11__Chapter_11_,
+        ex:APP_12,
+        ex:APP_12_4_a__i_,
+        ex:APP_12_4_a__ii_,
+        ex:APP_12__Guidelines___APP_2__referenced_,
+        ex:APP_13,
+        ex:APP_13_1__APP_Guidelines_paras_13_43_13_48_referenced_,
+        ex:APP_13_5,
+        ex:APP_13__APP_11_2,
+        ex:APP_13__APP_Guidelines_Ch_13_,
+        ex:APP_13__APP_Guidelines_Chapter_13_,
+        ex:APP_13__APP_Guidelines__Ch_13_,
+        ex:APP_13__APP_Guidelines_paras_13_30_13_41_referenced_,
+        ex:APP_13__paras_13_63_13_64_,
+        ex:APP_1_2,
+        ex:APP_3_2__guidelines_para_3_19_,
+        ex:APP_3_6,
+        ex:APP_3__Guidelines_3_21_,
+        ex:APP_6_1_a_,
+        ex:APP_6__Key_points_,
+        ex:APP_7_3,
+        ex:APP_7__guidelines__para_7_23_referenced_,
+        ex:APP_8,
+        ex:APP_8_1__Guidelines_8_17_,
+        ex:APP_8_1__s_16A_1__Item_1,
+        ex:APP_8_2_b_,
+        ex:APP_8_2_c_,
+        ex:B_144,
+        ex:B_39,
+        ex:B_42,
+        ex:C_26,
+        ex:Chapter_12__APP_12_,
+        ex:Chapter_13__APP_13_,
+        ex:Clause_11,
+        ex:Paragraph_11_38,
+        ex:Paragraph_6_15,
+        ex:Permitted_general_situation__Arrangements_Order_,
+        ex:Privacy_Act_Part_IIIA,
+        ex:Privacy_Act_s_6D__exception_described_,
+        ex:s_16A_1___Item_1,
+        ex:s_8_1_ .
+
+ex:10_6 a ex:PolicyClause ;
+    rdfs:label "10.6" .
+
+ex:10_8 a ex:PolicyClause ;
+    rdfs:label "10.8" .
+
+ex:11_24 a ex:PolicyClause ;
+    rdfs:label "11.24" .
+
+ex:11_36 a ex:PolicyClause ;
+    rdfs:label "11.36" .
+
+ex:11_45 a ex:PolicyClause ;
+    rdfs:label "11.45" .
+
+ex:11_7 a ex:PolicyClause ;
+    rdfs:label "11.7" .
+
+ex:1_6 a ex:PolicyClause ;
+    rdfs:label "1.6" .
+
+ex:1_7__see_also_Chapter_11__APP_11__ a ex:PolicyClause ;
+    rdfs:label "1.7 (see also Chapter 11 (APP 11))" .
+
+ex:3_63 a ex:PolicyClause ;
+    rdfs:label "3.63" .
+
+ex:7_26 a ex:PolicyClause ;
+    rdfs:label "7.26" .
+
+ex:APP_1 a ex:PolicyClause ;
+    rdfs:label "APP 1" .
+
+ex:APP_11_1 a ex:PolicyClause ;
+    rdfs:label "APP 11.1" .
+
+ex:APP_11_28 a ex:PolicyClause ;
+    rdfs:label "APP 11.28" .
+
+ex:APP_11_2__Guidelines_11_42_ a ex:PolicyClause ;
+    rdfs:label "APP 11.2 (Guidelines 11.42)" .
+
+ex:APP_11__APP_Guidelines_Chapter_11_ a ex:PolicyClause ;
+    rdfs:label "APP 11 (APP Guidelines Chapter 11)" .
+
+ex:APP_11__Chapter_11_ a ex:PolicyClause ;
+    rdfs:label "APP 11 (Chapter 11)" .
+
+ex:APP_12_4_a__i_ a ex:PolicyClause ;
+    rdfs:label "APP 12.4(a)(i)" .
+
+ex:APP_12_4_a__ii_ a ex:PolicyClause ;
+    rdfs:label "APP 12.4(a)(ii)" .
+
+ex:APP_12__Guidelines___APP_2__referenced_ a ex:PolicyClause ;
+    rdfs:label "APP 12 (Guidelines); APP 2 (referenced)" .
+
+ex:APP_13_1__APP_Guidelines_paras_13_43_13_48_referenced_ a ex:PolicyClause ;
+    rdfs:label "APP 13.1 (APP Guidelines paras 13.43–13.48 referenced)" .
+
+ex:APP_13__APP_11_2 a ex:PolicyClause ;
+    rdfs:label "APP 13; APP 11.2" .
+
+ex:APP_13__APP_Guidelines_Ch_13_ a ex:PolicyClause ;
+    rdfs:label "APP 13 (APP Guidelines Ch 13)" .
+
+ex:APP_13__APP_Guidelines_Chapter_13_ a ex:PolicyClause ;
+    rdfs:label "APP 13 (APP Guidelines Chapter 13)" .
+
+ex:APP_13__APP_Guidelines__Ch_13_ a ex:PolicyClause ;
+    rdfs:label "APP 13 (APP Guidelines, Ch 13)" .
+
+ex:APP_13__APP_Guidelines_paras_13_30_13_41_referenced_ a ex:PolicyClause ;
+    rdfs:label "APP 13 (APP Guidelines paras 13.30–13.41 referenced)" .
+
+ex:APP_13__paras_13_63_13_64_ a ex:PolicyClause ;
+    rdfs:label "APP 13 (paras 13.63–13.64)" .
+
+ex:APP_3_2__guidelines_para_3_19_ a ex:PolicyClause ;
+    rdfs:label "APP 3.2 (guidelines para 3.19)" .
+
+ex:APP_3_6 a ex:PolicyClause ;
+    rdfs:label "APP 3.6" .
+
+ex:APP_3__Guidelines_3_21_ a ex:PolicyClause ;
+    rdfs:label "APP 3 (Guidelines 3.21)" .
+
+ex:APP_6_1_a_ a ex:PolicyClause ;
+    rdfs:label "APP 6.1(a)" .
+
+ex:APP_6__Key_points_ a ex:PolicyClause ;
+    rdfs:label "APP 6 (Key points)" .
+
+ex:APP_7_3 a ex:PolicyClause ;
+    rdfs:label "APP 7.3" .
+
+ex:APP_7__guidelines__para_7_23_referenced_ a ex:PolicyClause ;
+    rdfs:label "APP 7 (guidelines, para 7.23 referenced)" .
+
+ex:APP_8 a ex:PolicyClause ;
+    rdfs:label "APP 8" .
+
+ex:APP_8_1__Guidelines_8_17_ a ex:PolicyClause ;
+    rdfs:label "APP 8.1 (Guidelines 8.17)" .
+
+ex:APP_8_1__s_16A_1__Item_1 a ex:PolicyClause ;
+    rdfs:label "APP 8.1; s 16A(1) Item 1" .
+
+ex:APP_8_2_b_ a ex:PolicyClause ;
+    rdfs:label "APP 8.2(b)" .
+
+ex:APP_8_2_c_ a ex:PolicyClause ;
+    rdfs:label "APP 8.2(c)" .
+
+ex:B_144 a ex:PolicyClause ;
+    rdfs:label "B.144" .
+
+ex:B_39 a ex:PolicyClause ;
+    rdfs:label "B.39" .
+
+ex:B_42 a ex:PolicyClause ;
+    rdfs:label "B.42" .
+
+ex:C_26 a ex:PolicyClause ;
+    rdfs:label "C.26" .
+
+ex:Chapter_12__APP_12_ a ex:PolicyClause ;
+    rdfs:label "Chapter 12 (APP 12)" .
+
+ex:Chapter_13__APP_13_ a ex:PolicyClause ;
+    rdfs:label "Chapter 13 (APP 13)" .
+
+ex:Clause_11 a ex:PolicyClause ;
+    rdfs:label "Clause 11" .
+
+ex:Paragraph_6_15 a ex:PolicyClause ;
+    rdfs:label "Paragraph 6.15" .
+
+ex:Permitted_general_situation__Arrangements_Order_ a ex:PolicyClause ;
+    rdfs:label "Permitted general situation (Arrangements Order)" .
+
+ex:Privacy_Act_Part_IIIA a ex:PolicyClause ;
+    rdfs:label "Privacy Act Part IIIA" .
+
+ex:Privacy_Act_s_6D__exception_described_ a ex:PolicyClause ;
+    rdfs:label "Privacy Act s 6D (exception described)" .
+
+ex:s_16A_1___Item_1 a ex:PolicyClause ;
+    rdfs:label "s 16A(1), Item 1" .
+
+ex:s_8_1_ a ex:PolicyClause ;
+    rdfs:label "s 8(1)" .
+
+ex:11_9 a ex:PolicyClause ;
+    rdfs:label "11.9" .
+
+ex:APP_11_2__Guidelines_11_3_ a ex:PolicyClause ;
+    rdfs:label "APP 11.2 (Guidelines 11.3)" .
+
+ex:APP_12 a ex:PolicyClause ;
+    rdfs:label "APP 12" .
+
+ex:APP_13_5 a ex:PolicyClause ;
+    rdfs:label "APP 13.5" .
+
+ex:APP_1_2 a ex:PolicyClause ;
+    rdfs:label "APP 1.2" .
+
+ex:Paragraph_11_38 a ex:PolicyClause ;
+    rdfs:label "Paragraph 11.38" .
+
+ex:11_39 a ex:PolicyClause ;
+    rdfs:label "11.39" .
+
+ex:APP_11_2 a ex:PolicyClause ;
+    rdfs:label "APP 11.2" .
+
+ex:APP_13 a ex:PolicyClause ;
+    rdfs:label "APP 13" .
+
+ex:11_8 a ex:PolicyClause ;
+    rdfs:label "11.8" .
+
+ex:APP_11 a ex:PolicyClause ;
+    rdfs:label "APP 11" .
+
+ex:PrivacyRisk a ex:RiskType ;
+    rdfs:label "Privacy Risk" .
+

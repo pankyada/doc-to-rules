@@ -1,0 +1,149 @@
+@prefix ex: <http://org.example/risk#> .
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+ex:ComplianceRule a rdfs:Class ;
+    rdfs:subClassOf ex:Rule .
+
+ex:Control a rdfs:Class .
+
+ex:DataCategory a rdfs:Class .
+
+ex:EvidenceRequirement a rdfs:Class .
+
+ex:LexicalUnit a rdfs:Class .
+
+ex:PolicyClause a rdfs:Class .
+
+ex:PolicySource a rdfs:Class .
+
+ex:ProceduralRule a rdfs:Class ;
+    rdfs:subClassOf ex:Rule .
+
+ex:ProcessingActivity a rdfs:Class .
+
+ex:RiskEvent a rdfs:Class .
+
+ex:RiskRating a rdfs:Class .
+
+ex:RiskScenario a rdfs:Class .
+
+ex:RiskTreatment a rdfs:Class .
+
+ex:RiskType a rdfs:Class .
+
+ex:Rule a rdfs:Class .
+
+ex:Trigger a rdfs:Class .
+
+ex:Collect a ex:ProcessingActivity ;
+    rdfs:label "Collect" .
+
+ex:Delete a ex:ProcessingActivity ;
+    rdfs:label "Delete" .
+
+ex:Disclose a ex:ProcessingActivity ;
+    rdfs:label "Disclose" .
+
+ex:Log a ex:ProcessingActivity ;
+    rdfs:label "Log" .
+
+ex:PersonalInformation a ex:DataCategory ;
+    rdfs:label "Personal Information (PI)" .
+
+ex:SensitivePersonalInformation a ex:DataCategory ;
+    rdfs:label "Sensitive Personal Information (SPI)" .
+
+ex:Store a ex:ProcessingActivity ;
+    rdfs:label "Store" .
+
+ex:TrainML a ex:ProcessingActivity ;
+    rdfs:label "TrainML" .
+
+ex:Transfer a ex:ProcessingActivity ;
+    rdfs:label "Transfer" .
+
+ex:Use a ex:ProcessingActivity ;
+    rdfs:label "Use" .
+
+ex:activates a rdf:Property ;
+    rdfs:domain ex:Trigger ;
+    rdfs:range ex:Rule .
+
+ex:appliesToRisk a rdf:Property ;
+    rdfs:domain ex:Rule ;
+    rdfs:range ex:RiskType .
+
+ex:derivedFrom a rdf:Property ;
+    rdfs:domain ex:Rule ;
+    rdfs:range ex:PolicyClause .
+
+ex:hasClause a rdf:Property ;
+    rdfs:domain ex:PolicySource ;
+    rdfs:range ex:PolicyClause .
+
+ex:hasPrecondition a rdf:Property ;
+    rdfs:domain ex:Rule ;
+    rdfs:range ex:Trigger .
+
+ex:implementsControl a rdf:Property ;
+    rdfs:domain ex:RiskTreatment ;
+    rdfs:range ex:Control .
+
+ex:indicatesScenario a rdf:Property ;
+    rdfs:domain ex:Rule ;
+    rdfs:range ex:RiskScenario .
+
+ex:leadsToEvent a rdf:Property ;
+    rdfs:domain ex:RiskScenario ;
+    rdfs:range ex:RiskEvent .
+
+ex:mapsToActivity a rdf:Property ;
+    rdfs:domain ex:LexicalUnit ;
+    rdfs:range ex:ProcessingActivity .
+
+ex:mapsToDataCategory a rdf:Property ;
+    rdfs:domain ex:LexicalUnit ;
+    rdfs:range ex:DataCategory .
+
+ex:mapsToTrigger a rdf:Property ;
+    rdfs:domain ex:LexicalUnit ;
+    rdfs:range ex:Trigger .
+
+ex:mitigatedBy a rdf:Property ;
+    rdfs:domain ex:RiskScenario ;
+    rdfs:range ex:RiskTreatment .
+
+ex:producesRating a rdf:Property ;
+    rdfs:domain ex:ProceduralRule ;
+    rdfs:range ex:RiskRating .
+
+ex:ratingHigh a ex:RiskRating ;
+    ex:riskRatingValue "High" .
+
+ex:ratingLow a ex:RiskRating ;
+    ex:riskRatingValue "Low" .
+
+ex:ratingMedHigh a ex:RiskRating ;
+    ex:riskRatingValue "Medium-High" .
+
+ex:ratingMedium a ex:RiskRating ;
+    ex:riskRatingValue "Medium" .
+
+ex:recommendsControl a rdf:Property ;
+    rdfs:domain ex:Rule ;
+    rdfs:range ex:Control .
+
+ex:relatedLexical a rdf:Property ;
+    rdfs:domain ex:LexicalUnit ;
+    rdfs:range ex:LexicalUnit .
+
+ex:requiresEvidence a rdf:Property ;
+    rdfs:domain ex:ComplianceRule ;
+    rdfs:range ex:EvidenceRequirement .
+
+ex:riskRatingValue a rdf:Property ;
+    rdfs:domain ex:RiskRating ;
+    rdfs:range xsd:string .
+

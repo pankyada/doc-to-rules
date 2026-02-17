@@ -1,0 +1,12 @@
+{
+  "meta": {
+    "stage": "enrich",
+    "saved_at": "2026-02-15T09:50:13.731049+00:00",
+    "source_file": "/Users/pankajkumaryadav/Downloads/app-guidelines-july-2019.pdf",
+    "source_mtime": 1771137273.3947017,
+    "summary": "enrichments=0"
+  },
+  "data": {
+    "enrichments": []
+  }
+}

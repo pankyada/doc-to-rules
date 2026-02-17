@@ -1,0 +1,1110 @@
+{
+  "meta": {
+    "stage": "consolidate",
+    "saved_at": "2026-02-15T09:46:39.883581+00:00",
+    "source_file": "/Users/pankajkumaryadav/Downloads/app-guidelines-july-2019.pdf",
+    "source_mtime": 1771137273.3947017,
+    "summary": "rules=60"
+  },
+  "data": {
+    "consolidated_rules": [
+      {
+        "rule_id": "RULE-001",
+        "title": "Implement personal information security controls",
+        "description": "APP entities must take reasonable steps to protect personal information from misuse, interference, loss, and unauthorised access, modification or disclosure. Where relevant, this includes implementing IT security systems such as access controls and audit trails to limit and manage access to information.",
+        "rule_type": "procedural",
+        "obligation_type": "requirement",
+        "actors": [
+          "APP entity",
+          "organisation"
+        ],
+        "source_clause_refs": [
+          "1.7 (see also Chapter 11 (APP 11))",
+          "11.8"
+        ],
+        "merged_from": [
+          "OBL-C185-2",
+          "OBL-C900-4"
+        ],
+        "confidence": 0.85
+      },
+      {
+        "rule_id": "RULE-002",
+        "title": "If destruction impossible, de-identify or put beyond use",
+        "description": "Where irretrievable destruction of electronic personal information is not possible, the organisation must take reasonable steps to protect privacy by de-identifying the information and/or destroying it by putting it beyond use to comply with APP 11.2.",
+        "rule_type": "procedural",
+        "obligation_type": "requirement",
+        "actors": [
+          "organisation"
+        ],
+        "source_clause_refs": [
+          "APP 11.2",
+          "Paragraph 11.38"
+        ],
+        "merged_from": [
+          "OBL-C936-2",
+          "OBL-C937-1"
+        ],
+        "confidence": 0.8
+      },
+      {
+        "rule_id": "RULE-003",
+        "title": "Assess and act on correction requests",
+        "description": "Upon receiving a correction request, an APP entity must decide whether it is satisfied the information is incorrect. If satisfied, the APP entity must take reasonable steps to correct the information.",
+        "rule_type": "procedural",
+        "obligation_type": "requirement",
+        "actors": [
+          "APP entity"
+        ],
+        "source_clause_refs": [
+          "APP 13.1 (APP Guidelines paras 13.43\u201313.48 referenced)"
+        ],
+        "merged_from": [
+          "OBL-C1016-3"
+        ],
+        "confidence": 1.0
+      },
+      {
+        "rule_id": "RULE-004",
+        "title": "Safeguard beyond-use personal information",
+        "description": "An organisation must protect beyond-use personal information with appropriate technical, physical, and organisational security safeguards.",
+        "rule_type": "procedural",
+        "obligation_type": "requirement",
+        "actors": [
+          "organisation"
+        ],
+        "source_clause_refs": [
+          "11.39"
+        ],
+        "merged_from": [
+          "OBL-C938-3"
+        ],
+        "confidence": 1.0
+      },
+      {
+        "rule_id": "RULE-005",
+        "title": "Implement privacy governance to comply with APPs",
+        "description": "An APP entity must take reasonable steps to implement practices, procedures and systems appropriate to its circumstances and functions or activities. These measures must ensure compliance with the APPs and any binding registered APP code, and support compliant handling including inquiries and complaints.",
+        "rule_type": "procedural",
+        "obligation_type": "requirement",
+        "actors": [
+          "APP entity"
+        ],
+        "source_clause_refs": [
+          "APP 1",
+          "APP 1.2",
+          "1.6",
+          "11.8"
+        ],
+        "merged_from": [
+          "OBL-C177-2",
+          "OBL-C181-1",
+          "OBL-C179-1",
+          "OBL-C184-1",
+          "OBL-C180-3",
+          "OBL-C900-2"
+        ],
+        "confidence": 0.85
+      },
+      {
+        "rule_id": "RULE-006",
+        "title": "Consent or legal basis for incentivised PI collection/disclosure",
+        "description": "An organisation (including an APP entity or small business operator where the exception applies) must not offer a benefit, service or advantage to collect personal information about an individual from anyone else unless the individual consents or the collection is required or authorised by or under legislation. The organisation must not disclose personal information about an individual for a benefit, service or advantage unless the individual consents or the disclosure is required or authorised by or under legislation.",
+        "rule_type": "procedural",
+        "obligation_type": "prohibition",
+        "actors": [
+          "organisation",
+          "small business operator (where exception applies)",
+          "APP entity"
+        ],
+        "source_clause_refs": [
+          "Privacy Act s 6D (exception described)"
+        ],
+        "merged_from": [
+          "OBL-C41-1",
+          "OBL-C41-2"
+        ],
+        "confidence": 0.8
+      },
+      {
+        "rule_id": "RULE-007",
+        "title": "Handle credit information per Privacy Act Part IIIA",
+        "description": "Credit reporting participants must handle credit-related personal information in accordance with the requirements of Part IIIA of the Privacy Act.",
+        "rule_type": "procedural",
+        "obligation_type": "requirement",
+        "actors": [
+          "credit reporting participant",
+          "credit reporting body",
+          "credit provider",
+          "third party recipient (credit-related personal information)"
+        ],
+        "source_clause_refs": [
+          "Privacy Act Part IIIA"
+        ],
+        "merged_from": [
+          "OBL-app-guidelines-july-2019.pdf::chunk_32-5"
+        ],
+        "confidence": 1.0
+      },
+      {
+        "rule_id": "RULE-008",
+        "title": "Irretrievably destroy beyond-use personal information when possible",
+        "description": "An organisation must commit to take reasonable steps to irretrievably destroy personal information that is beyond use if, or when, this becomes possible.",
+        "rule_type": "procedural",
+        "obligation_type": "requirement",
+        "actors": [
+          "organisation"
+        ],
+        "source_clause_refs": [
+          "11.39"
+        ],
+        "merged_from": [
+          "OBL-C938-5"
+        ],
+        "confidence": 1.0
+      },
+      {
+        "rule_id": "RULE-009",
+        "title": "Tailor electronic destruction steps to storage hardware",
+        "description": "Entities must take reasonable steps to destroy personal information held in electronic form. The destruction approach must be tailored to the type of hardware used to store the personal information.",
+        "rule_type": "procedural",
+        "obligation_type": "requirement",
+        "actors": [
+          "APP entity",
+          "organisation"
+        ],
+        "source_clause_refs": [
+          "APP 11 (APP Guidelines Chapter 11)"
+        ],
+        "merged_from": [
+          "OBL-C935-3"
+        ],
+        "confidence": 1.0
+      },
+      {
+        "rule_id": "RULE-010",
+        "title": "Correct personal information or notify refusal",
+        "description": "An APP entity must respond to a correction request by correcting the personal information as requested or by notifying the individual of its refusal to correct it.",
+        "rule_type": "procedural",
+        "obligation_type": "requirement",
+        "actors": [
+          "APP entity"
+        ],
+        "source_clause_refs": [
+          "APP 13"
+        ],
+        "merged_from": [
+          "OBL-C1053-5"
+        ],
+        "confidence": 1.0
+      },
+      {
+        "rule_id": "RULE-011",
+        "title": "Destroy or de-identify unneeded personal information",
+        "description": "An APP entity/organisation must take reasonable steps to destroy personal information or ensure it is de-identified once it is no longer needed for any permitted purpose for which it may be used or disclosed under the APPs. This does not apply where the information is contained in a Commonwealth record or retention is otherwise required by law or a court/tribunal order.",
+        "rule_type": "procedural",
+        "obligation_type": "requirement",
+        "actors": [
+          "APP entity",
+          "organisation"
+        ],
+        "source_clause_refs": [
+          "APP 11",
+          "APP 11.2",
+          "APP 11.2 (Guidelines 11.3)",
+          "APP 11.28",
+          "APP 11 (Chapter 11)"
+        ],
+        "merged_from": [
+          "OBL-C888-2",
+          "OBL-C912-1",
+          "OBL-app-guidelines-july-2019.pdf::chunk_881-2",
+          "OBL-C892-1",
+          "OBL-C923-1",
+          "OBL-C931-1",
+          "OBL-C960-3",
+          "OBL-app-guidelines-july-2019.pdf::chunk_1013-1"
+        ],
+        "confidence": 0.9
+      },
+      {
+        "rule_id": "RULE-012",
+        "title": "Respond to access requests promptly with outcome",
+        "description": "An organisation must respond to an access request within a reasonable period after the request is made. The response must either provide access to the requested personal information or notify the individual of the organisation\u2019s refusal to give access.",
+        "rule_type": "procedural",
+        "obligation_type": "requirement",
+        "actors": [
+          "organisation"
+        ],
+        "source_clause_refs": [
+          "APP 12.4(a)(ii)"
+        ],
+        "merged_from": [
+          "OBL-app-guidelines-july-2019.pdf::chunk_995-1",
+          "OBL-app-guidelines-july-2019.pdf::chunk_995-2"
+        ],
+        "confidence": 0.9
+      },
+      {
+        "rule_id": "RULE-013",
+        "title": "Respond to correction requests within 30 days",
+        "description": "An agency must respond to a request to correct a record or to associate a statement within 30 calendar days starting the day after receiving the request. An organisation\u2019s reasonable response period for a correction request should not exceed 30 calendar days.",
+        "rule_type": "procedural",
+        "obligation_type": "requirement",
+        "actors": [
+          "agency",
+          "organisation"
+        ],
+        "source_clause_refs": [
+          "APP 13.5"
+        ],
+        "merged_from": [
+          "OBL-C1053-1",
+          "OBL-C1053-4"
+        ],
+        "confidence": 0.85
+      },
+      {
+        "rule_id": "RULE-014",
+        "title": "Consider security when destroying or de-identifying PI",
+        "description": "An APP entity should consider personal information security when personal information is destroyed or de-identified after it is no longer needed. Destruction and de-identification processes should be performed securely to prevent unauthorised access or disclosure during disposal.",
+        "rule_type": "procedural",
+        "obligation_type": "requirement",
+        "actors": [
+          "APP entity"
+        ],
+        "source_clause_refs": [
+          "11.9"
+        ],
+        "merged_from": [
+          "OBL-C901-4"
+        ],
+        "confidence": 1.0
+      },
+      {
+        "rule_id": "RULE-015",
+        "title": "Do not infer consent from silence",
+        "description": "An APP entity must not assume an individual has consented solely because they did not object. An APP entity must not infer consent from silence in response to a proposal to handle personal information.",
+        "rule_type": "procedural",
+        "obligation_type": "prohibition",
+        "actors": [
+          "APP entity"
+        ],
+        "source_clause_refs": [
+          "B.39"
+        ],
+        "merged_from": [
+          "OBL-C65-7"
+        ],
+        "confidence": 1.0
+      },
+      {
+        "rule_id": "RULE-016",
+        "title": "Increase due diligence for overseas recipients with weak safeguards",
+        "description": "An APP entity must apply more rigorous reasonable steps when an overseas recipient has limited technical and operational safeguards to protect privacy.",
+        "rule_type": "procedural",
+        "obligation_type": "condition",
+        "actors": [
+          "APP entity"
+        ],
+        "source_clause_refs": [
+          "APP 8.1 (Guidelines 8.17)"
+        ],
+        "merged_from": [
+          "OBL-C707-7"
+        ],
+        "confidence": 1.0
+      },
+      {
+        "rule_id": "RULE-017",
+        "title": "Prevent employee unauthorised personal information disclosure",
+        "description": "APP entities must take reasonable steps to ensure employees do not disclose personal information without authorisation while performing their employment duties.",
+        "rule_type": "procedural",
+        "obligation_type": "requirement",
+        "actors": [
+          "APP entity"
+        ],
+        "source_clause_refs": [
+          "s 8(1)"
+        ],
+        "merged_from": [
+          "OBL-C917-1"
+        ],
+        "confidence": 1.0
+      },
+      {
+        "rule_id": "RULE-018",
+        "title": "Tailor personal data destruction to storage medium",
+        "description": "An organisation must ensure reasonable steps to destroy personal information are appropriate to the storage medium. Destruction steps must reflect whether the personal information is held in hard copy or electronic form.",
+        "rule_type": "procedural",
+        "obligation_type": "requirement",
+        "actors": [
+          "organisation"
+        ],
+        "source_clause_refs": [
+          "11.36"
+        ],
+        "merged_from": [
+          "OBL-C932-2"
+        ],
+        "confidence": 1.0
+      },
+      {
+        "rule_id": "RULE-019",
+        "title": "Implement access controls with logs and audit trails",
+        "description": "The organisation must implement access controls, including logs and audit trails, to protect beyond-use personal information.",
+        "rule_type": "procedural",
+        "obligation_type": "requirement",
+        "actors": [
+          "organisation"
+        ],
+        "source_clause_refs": [
+          "11.39"
+        ],
+        "merged_from": [
+          "OBL-C938-4"
+        ],
+        "confidence": 1.0
+      },
+      {
+        "rule_id": "RULE-020",
+        "title": "Assess whether de-identification is appropriate",
+        "description": "When intending to comply with APP 11.2 via de-identification, the organisation must consider whether de-identification is appropriate in the circumstances.",
+        "rule_type": "procedural",
+        "obligation_type": "requirement",
+        "actors": [
+          "organisation"
+        ],
+        "source_clause_refs": [
+          "APP 11.2 (Guidelines 11.42)"
+        ],
+        "merged_from": [
+          "OBL-C943-1"
+        ],
+        "confidence": 1.0
+      },
+      {
+        "rule_id": "RULE-021",
+        "title": "Assess information security before and during PI handling",
+        "description": "An APP entity must consider personal information security before collecting personal information, including whether it should collect the information at all, and also when the information is collected and held.",
+        "rule_type": "procedural",
+        "obligation_type": "requirement",
+        "actors": [
+          "APP entity"
+        ],
+        "source_clause_refs": [
+          "11.9"
+        ],
+        "merged_from": [
+          "OBL-C901-2",
+          "OBL-C901-3"
+        ],
+        "confidence": 0.9
+      },
+      {
+        "rule_id": "RULE-022",
+        "title": "Take reasonable steps to secure personal information held",
+        "description": "An APP entity must take reasonable steps to protect the personal information it holds from misuse, interference and loss, and from unauthorised access, modification or disclosure (including third-party unauthorised access). What constitutes reasonable steps depends on the circumstances, including the sensitivity of the information and the nature of the entity.",
+        "rule_type": "procedural",
+        "obligation_type": "requirement",
+        "actors": [
+          "APP entity"
+        ],
+        "source_clause_refs": [
+          "APP 11",
+          "APP 11.1",
+          "10.6"
+        ],
+        "merged_from": [
+          "OBL-C81-1",
+          "OBL-C888-1",
+          "OBL-C76-1",
+          "OBL-C492-1",
+          "OBL-C497-1",
+          "OBL-C687-1",
+          "OBL-C891-1",
+          "OBL-C1012-3",
+          "OBL-C849-1"
+        ],
+        "confidence": 0.85
+      },
+      {
+        "rule_id": "RULE-023",
+        "title": "Verify third-party destruction or de-identification completed",
+        "description": "When an organisation instructs a third party to irretrievably destroy or de-identify personal information held on the third party\u2019s hardware, the organisation must take reasonable steps to verify the destruction or de-identification has occurred.",
+        "rule_type": "procedural",
+        "obligation_type": "requirement",
+        "actors": [
+          "organisation"
+        ],
+        "source_clause_refs": [
+          "11.45",
+          "APP 11.2"
+        ],
+        "merged_from": [
+          "OBL-C946-1",
+          "OBL-C936-4"
+        ],
+        "confidence": 0.85
+      },
+      {
+        "rule_id": "RULE-024",
+        "title": "Assess impracticability before secondary use or disclosure",
+        "description": "An APP entity may use or disclose personal information for a secondary purpose without consent only if obtaining the individual's consent is unreasonable or impracticable at the time of the proposed use or disclosure. The organisation should assess whether consent is impracticable at that time before proceeding.",
+        "rule_type": "procedural",
+        "obligation_type": "condition",
+        "actors": [
+          "APP entity",
+          "organisation"
+        ],
+        "source_clause_refs": [
+          "s 16A(1), Item 1",
+          "7.26"
+        ],
+        "merged_from": [
+          "OBL-C538-1",
+          "OBL-C635-2"
+        ],
+        "confidence": 0.8
+      },
+      {
+        "rule_id": "RULE-025",
+        "title": "Secure personal information held by APP entity",
+        "description": "An APP entity must take active measures to ensure the security of personal information it holds. Where a provider (including a cloud service provider) handles the information, the APP entity should ensure appropriate security measures will be used by the provider to maintain effective control.",
+        "rule_type": "procedural",
+        "obligation_type": "requirement",
+        "actors": [
+          "APP entity",
+          "cloud service provider"
+        ],
+        "source_clause_refs": [
+          "APP 11",
+          "B.144"
+        ],
+        "merged_from": [
+          "OBL-C890-1",
+          "OBL-C140-6"
+        ],
+        "confidence": 0.8
+      },
+      {
+        "rule_id": "RULE-026",
+        "title": "Meet APP 12 access request response time",
+        "description": "An APP entity must respond to an individual\u2019s access request within the response time requirements specified under APP 12.",
+        "rule_type": "procedural",
+        "obligation_type": "requirement",
+        "actors": [
+          "APP entity"
+        ],
+        "source_clause_refs": [
+          "APP 12"
+        ],
+        "merged_from": [
+          "OBL-C989-2",
+          "OBL-C961-2"
+        ],
+        "confidence": 1.0
+      },
+      {
+        "rule_id": "RULE-027",
+        "title": "Audit and correct poor personal data quality",
+        "description": "APP entities must implement internal practices, procedures and systems to audit, monitor, identify and correct poor quality personal information, including staff training. These controls should support ongoing data quality management.",
+        "rule_type": "procedural",
+        "obligation_type": "requirement",
+        "actors": [
+          "APP entity"
+        ],
+        "source_clause_refs": [
+          "10.8"
+        ],
+        "merged_from": [
+          "OBL-C852-1"
+        ],
+        "confidence": 1.0
+      },
+      {
+        "rule_id": "RULE-028",
+        "title": "Meet APP 13 correction request response time",
+        "description": "An APP entity must respond to a correction request within the response time requirements specified under APP 13 (paras 13.63\u201313.64).",
+        "rule_type": "procedural",
+        "obligation_type": "requirement",
+        "actors": [
+          "APP entity"
+        ],
+        "source_clause_refs": [
+          "APP 13 (paras 13.63\u201313.64)"
+        ],
+        "merged_from": [
+          "OBL-C1020-5"
+        ],
+        "confidence": 1.0
+      },
+      {
+        "rule_id": "RULE-029",
+        "title": "Allow direct marketing only with consent",
+        "description": "An organisation/APP entity may use or disclose personal information for direct marketing only if the individual has consented to that use or disclosure for that purpose.",
+        "rule_type": "compliance",
+        "obligation_type": "condition",
+        "actors": [
+          "organisation",
+          "APP entity"
+        ],
+        "source_clause_refs": [
+          "APP 7 (guidelines, para 7.23 referenced)"
+        ],
+        "merged_from": [
+          "OBL-C620-1"
+        ],
+        "confidence": 1.0
+      },
+      {
+        "rule_id": "RULE-030",
+        "title": "Implement procedures to obtain and record consent",
+        "description": "As far as practicable, implement procedures and systems to obtain individuals\u2019 consent and record it. Consent records should reduce doubt about whether consent was given.",
+        "rule_type": "compliance",
+        "obligation_type": "requirement",
+        "actors": [
+          "APP entity"
+        ],
+        "source_clause_refs": [
+          "B.42"
+        ],
+        "merged_from": [
+          "OBL-C67-1"
+        ],
+        "confidence": 1.0
+      },
+      {
+        "rule_id": "RULE-031",
+        "title": "Do not treat third-party requests as compelled disclosure",
+        "description": "Under this permitted general situation, an APP entity is not compelled to disclose personal information in response to a third-party request. Disclosure remains discretionary and must not be treated as legally required solely due to the request.",
+        "rule_type": "procedural",
+        "obligation_type": "permission",
+        "actors": [
+          "APP entity"
+        ],
+        "source_clause_refs": [
+          "C.26"
+        ],
+        "merged_from": [
+          "OBL-C154-5"
+        ],
+        "confidence": 1.0
+      },
+      {
+        "rule_id": "RULE-032",
+        "title": "Supervise staff handling personal information",
+        "description": "APP entities must apply appropriate supervision to staff who regularly handle personal information. APP entities must reinforce APP 1.2 privacy practices, procedures and systems through such supervision.",
+        "rule_type": "procedural",
+        "obligation_type": "requirement",
+        "actors": [
+          "APP entity",
+          "organisation"
+        ],
+        "source_clause_refs": [
+          "APP 1.2"
+        ],
+        "merged_from": [
+          "OBL-C188-4"
+        ],
+        "confidence": 1.0
+      },
+      {
+        "rule_id": "RULE-033",
+        "title": "Obtain individual consent for third-party collection",
+        "description": "An agency may collect personal information from someone other than the individual only if the individual consents to that collection.",
+        "rule_type": "procedural",
+        "obligation_type": "condition",
+        "actors": [
+          "agency"
+        ],
+        "source_clause_refs": [
+          "APP 3.6"
+        ],
+        "merged_from": [
+          "OBL-C362-3"
+        ],
+        "confidence": 1.0
+      },
+      {
+        "rule_id": "RULE-034",
+        "title": "Meet conditions before using data for direct marketing",
+        "description": "An organisation may use or disclose personal information (other than sensitive information) for direct marketing only if the specified consent/opt-out and communication conditions are satisfied.",
+        "rule_type": "procedural",
+        "obligation_type": "condition",
+        "actors": [
+          "organisation"
+        ],
+        "source_clause_refs": [
+          "APP 7.3"
+        ],
+        "merged_from": [
+          "OBL-C630-1"
+        ],
+        "confidence": 1.0
+      },
+      {
+        "rule_id": "RULE-035",
+        "title": "Disclose overseas without APP 8.1 only under exceptions",
+        "description": "An APP entity may disclose personal information to an overseas recipient without complying with APP 8.1 only where the specified consent and serious-threat conditions are satisfied.",
+        "rule_type": "procedural",
+        "obligation_type": "permission",
+        "actors": [
+          "APP entity"
+        ],
+        "source_clause_refs": [
+          "APP 8.1; s 16A(1) Item 1"
+        ],
+        "merged_from": [
+          "OBL-C739-1"
+        ],
+        "confidence": 1.0
+      },
+      {
+        "rule_id": "RULE-036",
+        "title": "Limit overseas cloud provider PI handling by contract",
+        "description": "The APP entity must have a binding contract requiring the overseas cloud provider to handle personal information only for the limited purposes of storage and enabling the entity to access it.",
+        "rule_type": "compliance",
+        "obligation_type": "requirement",
+        "actors": [
+          "APP entity",
+          "overseas cloud provider"
+        ],
+        "source_clause_refs": [
+          "APP 8"
+        ],
+        "merged_from": [
+          "OBL-C698-1"
+        ],
+        "confidence": 1.0
+      },
+      {
+        "rule_id": "RULE-037",
+        "title": "Require recipient breach response plan and notification mechanism",
+        "description": "Contractual arrangements must require the overseas recipient to implement a data breach response plan that includes a mechanism to notify the APP entity where there are reasonable grounds to suspect a data breach.",
+        "rule_type": "compliance",
+        "obligation_type": "requirement",
+        "actors": [
+          "overseas recipient"
+        ],
+        "source_clause_refs": [
+          "Clause 11"
+        ],
+        "merged_from": [
+          "OBL-C703-5"
+        ],
+        "confidence": 1.0
+      },
+      {
+        "rule_id": "RULE-038",
+        "title": "Obtain informed consent to bypass APP 8.1 overseas disclosure",
+        "description": "An APP entity may disclose personal information to an overseas recipient without complying with APP 8.1 only if it expressly informs the individual that APP 8.1 will not apply and the individual consents.",
+        "rule_type": "procedural",
+        "obligation_type": "condition",
+        "actors": [
+          "APP entity"
+        ],
+        "source_clause_refs": [
+          "APP 8.2(b)"
+        ],
+        "merged_from": [
+          "OBL-C725-1"
+        ],
+        "confidence": 1.0
+      },
+      {
+        "rule_id": "RULE-039",
+        "title": "Do not rely on overseas authorisation to bypass APP 8.1",
+        "description": "An APP entity must not rely on a requirement or authorisation in an overseas jurisdiction to disclose personal information overseas without complying with APP 8.1.",
+        "rule_type": "procedural",
+        "obligation_type": "prohibition",
+        "actors": [
+          "APP entity"
+        ],
+        "source_clause_refs": [
+          "APP 8.2(c)"
+        ],
+        "merged_from": [
+          "OBL-C733-2"
+        ],
+        "confidence": 1.0
+      },
+      {
+        "rule_id": "RULE-040",
+        "title": "Take reasonable steps to secure personal information",
+        "description": "APP entities must take reasonable steps to ensure the security of personal information. The steps must be tailored to relevant circumstances, including the entity\u2019s nature, data sensitivity, breach consequences, practicality, and privacy impacts.",
+        "rule_type": "procedural",
+        "obligation_type": "requirement",
+        "actors": [
+          "APP entity"
+        ],
+        "source_clause_refs": [
+          "11.7"
+        ],
+        "merged_from": [
+          "OBL-C899-1"
+        ],
+        "confidence": 1.0
+      },
+      {
+        "rule_id": "RULE-041",
+        "title": "Implement data breach prevention, detection, and response controls",
+        "description": "APP entities must take reasonable steps, where relevant, to implement strategies and controls to prevent, detect, and respond to data breaches.",
+        "rule_type": "procedural",
+        "obligation_type": "requirement",
+        "actors": [
+          "APP entity",
+          "organisation"
+        ],
+        "source_clause_refs": [
+          "11.8"
+        ],
+        "merged_from": [
+          "OBL-C900-6"
+        ],
+        "confidence": 1.0
+      },
+      {
+        "rule_id": "RULE-042",
+        "title": "Implement physical security to protect information assets",
+        "description": "APP entities must take reasonable steps, where relevant, to implement physical security measures to protect information and related assets.",
+        "rule_type": "procedural",
+        "obligation_type": "requirement",
+        "actors": [
+          "APP entity",
+          "organisation"
+        ],
+        "source_clause_refs": [
+          "11.8"
+        ],
+        "merged_from": [
+          "OBL-C900-7"
+        ],
+        "confidence": 1.0
+      },
+      {
+        "rule_id": "RULE-043",
+        "title": "De-identify personal information when appropriate",
+        "description": "Where de-identifying electronic personal information would be appropriate, the organisation must take reasonable steps to de-identify the personal information.",
+        "rule_type": "procedural",
+        "obligation_type": "condition",
+        "actors": [
+          "organisation"
+        ],
+        "source_clause_refs": [
+          "Paragraph 11.38"
+        ],
+        "merged_from": [
+          "OBL-C937-2"
+        ],
+        "confidence": 1.0
+      },
+      {
+        "rule_id": "RULE-044",
+        "title": "Search controlled records upon correction request",
+        "description": "Upon receiving a correction request, an APP entity must search the records it possesses or controls to assess whether the personal information to be corrected is contained in those records.",
+        "rule_type": "procedural",
+        "obligation_type": "requirement",
+        "actors": [
+          "APP entity"
+        ],
+        "source_clause_refs": [
+          "APP 13"
+        ],
+        "merged_from": [
+          "OBL-C1014-3"
+        ],
+        "confidence": 1.0
+      },
+      {
+        "rule_id": "RULE-045",
+        "title": "Explain additional information needed for correction requests",
+        "description": "If additional information or explanation is required to assess an individual\u2019s correction request, the APP entity must clearly explain what is needed and why the information already held is insufficient to act on the request.",
+        "rule_type": "compliance",
+        "obligation_type": "requirement",
+        "actors": [
+          "APP entity"
+        ],
+        "source_clause_refs": [
+          "APP 13 (APP Guidelines Chapter 13)"
+        ],
+        "merged_from": [
+          "OBL-app-guidelines-july-2019.pdf::chunk_1038-1"
+        ],
+        "confidence": 1.0
+      },
+      {
+        "rule_id": "RULE-046",
+        "title": "Permit correction request to third-party holder",
+        "description": "Where a third party holds an individual\u2019s personal information, the individual has a separate right to request that third party to correct the information.",
+        "rule_type": "procedural",
+        "obligation_type": "permission",
+        "actors": [
+          "individual",
+          "third party that holds personal information"
+        ],
+        "source_clause_refs": [
+          "APP 13 (APP Guidelines Ch 13)"
+        ],
+        "merged_from": [
+          "OBL-C1041-6"
+        ],
+        "confidence": 1.0
+      },
+      {
+        "rule_id": "RULE-047",
+        "title": "Explain reasons for refusing correction request",
+        "description": "If an APP entity refuses to correct personal information, it must explain the applicable reasons for the refusal, including specified grounds where relevant.",
+        "rule_type": "compliance",
+        "obligation_type": "requirement",
+        "actors": [
+          "APP entity"
+        ],
+        "source_clause_refs": [
+          "APP 13 (APP Guidelines, Ch 13)"
+        ],
+        "merged_from": [
+          "OBL-C1050-1"
+        ],
+        "confidence": 1.0
+      },
+      {
+        "rule_id": "RULE-048",
+        "title": "Assess permissibility of retaining personal information",
+        "description": "An APP entity must actively consider whether it is permitted to retain personal information it holds.",
+        "rule_type": "procedural",
+        "obligation_type": "requirement",
+        "actors": [
+          "APP entity"
+        ],
+        "source_clause_refs": [
+          "APP 11"
+        ],
+        "merged_from": [
+          "OBL-C890-2"
+        ],
+        "confidence": 1.0
+      },
+      {
+        "rule_id": "RULE-049",
+        "title": "Refuse anonymous access requests if impracticable",
+        "description": "An APP entity may refuse to deal with a personal information access request made anonymously where dealing with the request would be impracticable. The entity should assess practicability when determining whether to process the anonymous request.",
+        "rule_type": "procedural",
+        "obligation_type": "condition",
+        "actors": [
+          "APP entity"
+        ],
+        "source_clause_refs": [
+          "APP 12 (Guidelines); APP 2 (referenced)"
+        ],
+        "merged_from": [
+          "OBL-C959-3"
+        ],
+        "confidence": 1.0
+      },
+      {
+        "rule_id": "RULE-050",
+        "title": "Do not collect personal data for possible future use",
+        "description": "An APP entity must not collect personal information that is not required (or reasonably necessary) for a current function or activity merely because it might be needed in the future or to store it in a database for possible future need.",
+        "rule_type": "procedural",
+        "obligation_type": "prohibition",
+        "actors": [
+          "APP entity",
+          "organisation"
+        ],
+        "source_clause_refs": [
+          "APP 3 (Guidelines 3.21)",
+          "APP 3.2 (guidelines para 3.19)"
+        ],
+        "merged_from": [
+          "OBL-C305-5",
+          "OBL-C301-2"
+        ],
+        "confidence": 0.9
+      },
+      {
+        "rule_id": "RULE-051",
+        "title": "Start 30-day clock day after receiving request",
+        "description": "An agency must calculate the 30-day response period from the day after it receives an access or correction request.",
+        "rule_type": "procedural",
+        "obligation_type": "requirement",
+        "actors": [
+          "agency"
+        ],
+        "source_clause_refs": [
+          "APP 12.4(a)(i)",
+          "APP 13.5"
+        ],
+        "merged_from": [
+          "OBL-C991-2",
+          "OBL-C1053-2"
+        ],
+        "confidence": 0.9
+      },
+      {
+        "rule_id": "RULE-052",
+        "title": "Do not mandate access or correction request procedures",
+        "description": "An APP entity must not require an individual to follow a particular procedure to make a request to access or correct personal information.",
+        "rule_type": "procedural",
+        "obligation_type": "prohibition",
+        "actors": [
+          "APP entity"
+        ],
+        "source_clause_refs": [
+          "Chapter 12 (APP 12)",
+          "Chapter 13 (APP 13)"
+        ],
+        "merged_from": [
+          "OBL-C212-1",
+          "OBL-C212-2"
+        ],
+        "confidence": 0.9
+      },
+      {
+        "rule_id": "RULE-053",
+        "title": "Allow secondary use/disclosure only with individual consent",
+        "description": "An APP entity may use or disclose personal information for a secondary purpose only if the individual has consented to that secondary use or disclosure. Consent is a permitted ground for secondary use or disclosure under APP 6.",
+        "rule_type": "procedural",
+        "obligation_type": "condition",
+        "actors": [
+          "APP entity"
+        ],
+        "source_clause_refs": [
+          "APP 6 (Key points)",
+          "APP 6.1(a)",
+          "Paragraph 6.15"
+        ],
+        "merged_from": [
+          "OBL-C481-2",
+          "OBL-C479-2",
+          "OBL-C505-1",
+          "OBL-C504-1"
+        ],
+        "confidence": 0.85
+      },
+      {
+        "rule_id": "RULE-054",
+        "title": "Exempt Commonwealth records from destroy or de-identify duty",
+        "description": "An APP entity is not required to take reasonable steps to destroy or de-identify personal information if the information is contained in a Commonwealth record.",
+        "rule_type": "procedural",
+        "obligation_type": "condition",
+        "actors": [
+          "APP entity",
+          "organisation"
+        ],
+        "source_clause_refs": [
+          "APP 11.2 (Guidelines 11.3)",
+          "11.24"
+        ],
+        "merged_from": [
+          "OBL-C892-2",
+          "OBL-C914-1"
+        ],
+        "confidence": 1.0
+      },
+      {
+        "rule_id": "RULE-055",
+        "title": "Comply with APP 12 minimum access requirements",
+        "description": "An APP entity must comply with the minimum access requirements in APP 12 when handling access requests, including required response timeframes and the manner of providing access.",
+        "rule_type": "procedural",
+        "obligation_type": "requirement",
+        "actors": [
+          "APP entity"
+        ],
+        "source_clause_refs": [
+          "APP 12"
+        ],
+        "merged_from": [
+          "OBL-C951-2"
+        ],
+        "confidence": 1.0
+      },
+      {
+        "rule_id": "RULE-056",
+        "title": "Verify authorised requester for APP 13 correction",
+        "description": "An APP entity must be satisfied that a request to correct personal information under APP 13 is made by the individual concerned or by an authorised representative before acting on it.",
+        "rule_type": "procedural",
+        "obligation_type": "requirement",
+        "actors": [
+          "APP entity"
+        ],
+        "source_clause_refs": [
+          "APP 13"
+        ],
+        "merged_from": [
+          "OBL-C1020-1"
+        ],
+        "confidence": 1.0
+      },
+      {
+        "rule_id": "RULE-057",
+        "title": "Review continued need for personal information",
+        "description": "APP entities must consider whether they still need personal information for a permitted purpose. If not needed, they must take reasonable steps to destroy or de-identify the information in accordance with APP 11.2.",
+        "rule_type": "procedural",
+        "obligation_type": "requirement",
+        "actors": [
+          "APP entity"
+        ],
+        "source_clause_refs": [
+          "APP 13; APP 11.2"
+        ],
+        "merged_from": [
+          "OBL-C1014-1"
+        ],
+        "confidence": 1.0
+      },
+      {
+        "rule_id": "RULE-058",
+        "title": "Confirm inaccuracy before correcting personal information",
+        "description": "When an APP entity becomes aware personal information may require correction, it must first satisfy itself that the information is incorrect before taking reasonable steps to correct it.",
+        "rule_type": "procedural",
+        "obligation_type": "condition",
+        "actors": [
+          "APP entity"
+        ],
+        "source_clause_refs": [
+          "APP 13 (APP Guidelines paras 13.30\u201313.41 referenced)"
+        ],
+        "merged_from": [
+          "OBL-C1016-1"
+        ],
+        "confidence": 1.0
+      },
+      {
+        "rule_id": "RULE-059",
+        "title": "Permit personal data processing for distressed Australians overseas",
+        "description": "An agency may collect, use, or disclose personal information to assist Australian citizens who are in distress overseas, including in cases of detention, being victims of crime, repatriation, or crisis/emergency response.",
+        "rule_type": "procedural",
+        "obligation_type": "permission",
+        "actors": [
+          "agency"
+        ],
+        "source_clause_refs": [
+          "Permitted general situation (Arrangements Order)"
+        ],
+        "merged_from": [
+          "OBL-C157-2"
+        ],
+        "confidence": 1.0
+      },
+      {
+        "rule_id": "RULE-060",
+        "title": "Prohibit collecting personal data from found devices",
+        "description": "An organisation or APP entity must not collect personal information from files dumped accidentally or from electronic devices that are lost or left unattended.",
+        "rule_type": "procedural",
+        "obligation_type": "prohibition",
+        "actors": [
+          "organisation",
+          "APP entity"
+        ],
+        "source_clause_refs": [
+          "3.63"
+        ],
+        "merged_from": [
+          "OBL-C361-2"
+        ],
+        "confidence": 1.0
+      }
+    ]
+  }
+}

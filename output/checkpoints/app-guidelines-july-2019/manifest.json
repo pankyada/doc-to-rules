@@ -1,0 +1,44 @@
+{
+  "source_file": "/Users/pankajkumaryadav/Downloads/app-guidelines-july-2019.pdf",
+  "source_mtime": 1771137273.3947017,
+  "created_at": "2026-02-15T09:30:09.375771+00:00",
+  "updated_at": "2026-02-15T10:16:59.892547+00:00",
+  "stages": {
+    "ingest": {
+      "status": "completed",
+      "saved_at": "2026-02-15T09:30:13.609611+00:00",
+      "summary": "chunks=928",
+      "path": "output/checkpoints/app-guidelines-july-2019/ingest.json"
+    },
+    "extract": {
+      "status": "completed",
+      "saved_at": "2026-02-15T09:40:48.008940+00:00",
+      "summary": "chunk_extractions=928, obligations=1482",
+      "path": "output/checkpoints/app-guidelines-july-2019/extract.json"
+    },
+    "consolidate": {
+      "status": "completed",
+      "saved_at": "2026-02-15T09:46:39.883581+00:00",
+      "summary": "rules=60",
+      "path": "output/checkpoints/app-guidelines-july-2019/consolidate.json"
+    },
+    "enrich": {
+      "status": "completed",
+      "saved_at": "2026-02-15T09:50:13.731049+00:00",
+      "summary": "enrichments=0",
+      "path": "output/checkpoints/app-guidelines-july-2019/enrich.json"
+    },
+    "lexical": {
+      "status": "completed",
+      "saved_at": "2026-02-15T09:50:13.734735+00:00",
+      "summary": "lexical_units=0",
+      "path": "output/checkpoints/app-guidelines-july-2019/lexical.json"
+    },
+    "postprocess": {
+      "status": "completed",
+      "saved_at": "2026-02-15T10:16:59.889848+00:00",
+      "summary": "internal_rules=60",
+      "path": "/Users/pankajkumaryadav/Desktop/development/CBA/output/checkpoints/app-guidelines-july-2019/postprocess.json"
+    }
+  }
+}

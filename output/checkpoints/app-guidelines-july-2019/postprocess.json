@@ -1,0 +1,1668 @@
+{
+  "meta": {
+    "stage": "postprocess",
+    "saved_at": "2026-02-15T10:16:59.889848+00:00",
+    "source_file": "/Users/pankajkumaryadav/Downloads/app-guidelines-july-2019.pdf",
+    "source_mtime": 1771137273.3947017,
+    "summary": "internal_rules=60"
+  },
+  "data": {
+    "internal_rules": [
+      {
+        "internal_rule_id": "IRM-001",
+        "source_rule_id": "RULE-001",
+        "source_rule_type": "procedural",
+        "audience": "RiskExecutiveLLM",
+        "statement": "IF the application stores, processes, or transmits personal information without reasonable security controls (e.g., access controls and audit trails) to prevent misuse, interference, loss, or unauthorised access, modification, or disclosure THEN Inherent Risk is High",
+        "Rules": "Application stores/processes/transmits personal information AND lacks reasonable security controls (including access controls and audit trails) to prevent misuse/interference/loss/unauthorised access/modification/disclosure",
+        "InherentRisk": "High",
+        "Impact": "High",
+        "Likelihood": "Medium",
+        "rationale": "Personal information handled without access controls and audit trails increases exposure to unauthorised access/disclosure and data loss with material harm potential.",
+        "source_clause_refs": [
+          "1.7 (see also Chapter 11 (APP 11))",
+          "11.8"
+        ],
+        "controls": [
+          "Role-based access control (RBAC) or equivalent access controls",
+          "Audit logging/audit trails for access to personal information",
+          "Least privilege access management",
+          "Monitoring and review of access logs"
+        ],
+        "evidence": [
+          "Access control policy/configuration demonstrating restricted access to personal information",
+          "System audit log configuration and sample audit trail records",
+          "User access reviews and approvals for systems containing personal information",
+          "Monitoring/alerting reports for unauthorised access attempts"
+        ]
+      },
+      {
+        "internal_rule_id": "IRM-002",
+        "source_rule_id": "RULE-002",
+        "source_rule_type": "procedural",
+        "audience": "RiskExecutiveLLM",
+        "statement": "IF electronic personal information cannot be irretrievably destroyed THEN Inherent Risk is Medium-High",
+        "Rules": "Electronic personal information cannot be irretrievably destroyed (irreversible destruction not feasible).",
+        "InherentRisk": "Medium-High",
+        "Impact": "High",
+        "Likelihood": "Medium",
+        "rationale": "Inability to irretrievably destroy personal information increases exposure to privacy breach; reasonable steps (de-identification/put beyond use) are required to mitigate ongoing retention risk under APP 11.2.",
+        "source_clause_refs": [
+          "APP 11.2",
+          "Paragraph 11.38"
+        ],
+        "controls": [
+          "Implement de-identification when irretrievable destruction is not feasible",
+          "Apply 'put beyond use' destruction method when irretrievable destruction is not feasible",
+          "Document rationale and steps taken when irretrievable destruction is not feasible"
+        ],
+        "evidence": [
+          "Data destruction standard/procedure covering scenarios where irretrievable destruction is not possible",
+          "Records demonstrating de-identification or 'put beyond use' actions taken for applicable datasets",
+          "Technical assessment showing why irretrievable destruction was not feasible for the dataset/system"
+        ]
+      },
+      {
+        "internal_rule_id": "IRM-003",
+        "source_rule_id": "RULE-003",
+        "source_rule_type": "procedural",
+        "audience": "RiskExecutiveLLM",
+        "statement": "IF the application receives a personal information correction request AND the application cannot assess whether the information is incorrect OR cannot take reasonable steps to correct the information when satisfied it is incorrect THEN Inherent Risk is High",
+        "Rules": "Application processes personal information correction requests but lacks (a) a defined decision workflow to determine whether the information is incorrect and/or (b) an implemented mechanism to take reasonable steps to correct the information when satisfied it is incorrect.",
+        "InherentRisk": "High",
+        "Impact": "High",
+        "Likelihood": "Medium",
+        "rationale": "Failure to assess and action correction requests can result in inaccurate personal information being retained or used, creating significant privacy and compliance exposure; the likelihood is moderate where workflows and correction mechanisms are not embedded in the application and supporting operations.",
+        "source_clause_refs": [
+          "APP 13.1 (APP Guidelines paras 13.43\u201313.48 referenced)"
+        ],
+        "controls": [
+          "Documented correction request intake and assessment procedure",
+          "Role-based workflow for decisioning (satisfied/not satisfied) with approvals",
+          "Data correction capability across all authoritative stores and downstream replicas",
+          "Audit logging of request, assessment outcome, actions taken, and timestamps",
+          "Customer notification process where applicable",
+          "Exception handling process when not satisfied or unable to correct"
+        ],
+        "evidence": [
+          "Correction request workflow documentation (SOP/runbook)",
+          "System design showing correction propagation to all data stores",
+          "Sample audit logs for correction requests and completed corrections",
+          "Access control configuration for staff performing corrections",
+          "Test cases/results demonstrating correction updates in primary and downstream systems",
+          "Records of recent correction requests with outcomes and action timestamps"
+        ]
+      },
+      {
+        "internal_rule_id": "IRM-004",
+        "source_rule_id": "RULE-004",
+        "source_rule_type": "procedural",
+        "audience": "RiskExecutiveLLM",
+        "statement": "IF an application stores or processes beyond-use personal information without appropriate technical, physical, and organisational security safeguards THEN Inherent Risk is High",
+        "Rules": "Application stores or processes beyond-use personal information and lacks appropriate technical, physical, and organisational security safeguards.",
+        "InherentRisk": "High",
+        "Impact": "High",
+        "Likelihood": "Medium",
+        "rationale": "Beyond-use personal information with inadequate safeguards increases likelihood of unauthorized access, loss, or disclosure with high potential harm to customers and the bank.",
+        "source_clause_refs": [
+          "11.39"
+        ],
+        "controls": [
+          "Data classification and handling standard for beyond-use personal information",
+          "Encryption at rest and in transit",
+          "Strong access controls (least privilege) and privileged access management",
+          "Secure storage (e.g., hardened repositories) and physical security for media",
+          "Organisational controls (policies, training, procedures)",
+          "Security monitoring and incident response for repositories containing beyond-use personal information"
+        ],
+        "evidence": [
+          "Inventory identifying beyond-use personal information repositories",
+          "Access control lists/role mappings and periodic access review records",
+          "Encryption configuration and key management evidence",
+          "Physical security controls evidence for any storage media (if applicable)",
+          "Security policy/procedure documentation covering beyond-use personal information",
+          "Monitoring/alerting logs and incident response runbooks for relevant systems"
+        ]
+      },
+      {
+        "internal_rule_id": "IRM-005",
+        "source_rule_id": "RULE-005",
+        "source_rule_type": "procedural",
+        "audience": "RiskExecutiveLLM",
+        "statement": "IF the technology application lacks documented privacy governance practices, procedures and systems that are appropriate to the entity\u2019s circumstances and that ensure compliance with the Australian Privacy Principles (APPs) and any binding registered APP code (including support for privacy inquiries and complaints) THEN Inherent Risk is High",
+        "Rules": "No documented/implemented privacy governance framework (practices, procedures, systems) aligned to APPs/registered APP code, including processes for inquiries and complaints",
+        "InherentRisk": "High",
+        "Impact": "High",
+        "Likelihood": "Medium",
+        "rationale": "Absence of privacy governance increases risk of systemic non-compliance with APP obligations, including failures in handling personal information and responding to inquiries/complaints.",
+        "source_clause_refs": [
+          "APP 1",
+          "APP 1.2",
+          "1.6",
+          "11.8"
+        ],
+        "controls": [
+          "Privacy governance framework approved by accountable owner (policies/standards/procedures)",
+          "Privacy compliance monitoring and review cadence",
+          "Documented process for privacy inquiries and complaints (intake, triage, response SLAs, escalation)",
+          "Training/awareness program for staff handling personal information"
+        ],
+        "evidence": [
+          "Approved privacy policy/standard and supporting procedures mapped to APPs",
+          "Privacy governance operating model (roles/responsibilities) and review schedule",
+          "Records of privacy inquiries/complaints handling (tickets, logs, response metrics)",
+          "Compliance attestations or internal audit results covering APP governance"
+        ]
+      },
+      {
+        "internal_rule_id": "IRM-006",
+        "source_rule_id": "RULE-006",
+        "source_rule_type": "procedural",
+        "audience": "RiskExecutiveLLM",
+        "statement": "IF the application offers a benefit/service/advantage to collect personal information about an individual from a third party or to disclose personal information about an individual THEN Inherent Risk is High unless the individual has provided consent or the collection/disclosure is required or authorised by or under legislation.",
+        "Rules": "Application provides incentive/benefit/service/advantage in exchange for (a) collecting personal information about an individual from someone other than the individual, and/or (b) disclosing personal information about an individual, without documented individual consent and without documented legislative requirement/authorisation.",
+        "InherentRisk": "High",
+        "Impact": "High",
+        "Likelihood": "Medium",
+        "rationale": "Incentivised collection/disclosure of personal information without a valid legal basis or consent creates elevated privacy/regulatory exposure and potential for significant harm.",
+        "source_clause_refs": [
+          "Privacy Act s 6D (exception described)"
+        ],
+        "controls": [
+          "Consent management and recording (opt-in where required)",
+          "Legal basis assessment and sign-off for collection/disclosure activities",
+          "Data sharing governance and contractual controls for third-party collection/disclosure",
+          "Privacy impact assessment for incentivised data practices",
+          "Audit logging and monitoring of PI collection/disclosure events"
+        ],
+        "evidence": [
+          "Consent records linked to the individual and purpose",
+          "Documented legal basis (legislative citation) for each incentivised collection/disclosure workflow",
+          "Data flow diagrams showing collection sources and disclosure recipients",
+          "Approved PIA/assessment for incentivised PI collection/disclosure",
+          "System logs demonstrating enforcement of consent/legal-basis checks"
+        ]
+      },
+      {
+        "internal_rule_id": "IRM-007",
+        "source_rule_id": "RULE-007",
+        "source_rule_type": "procedural",
+        "audience": "RiskExecutiveLLM",
+        "statement": "IF the application handles credit-related personal information as a credit reporting participant (including as a credit reporting body, credit provider, or third-party recipient) AND is not designed and operated in accordance with Privacy Act Part IIIA requirements THEN Inherent Risk is High",
+        "Rules": "Application handles credit-related personal information in the capacity of a credit reporting participant (credit reporting body, credit provider, or third-party recipient) without documented and implemented compliance to Privacy Act Part IIIA",
+        "InherentRisk": "High",
+        "Impact": "High",
+        "Likelihood": "Medium",
+        "rationale": "Non-conformance with Privacy Act Part IIIA when processing credit-related personal information creates material regulatory, privacy, and customer harm exposure.",
+        "source_clause_refs": [
+          "Privacy Act Part IIIA"
+        ],
+        "controls": [
+          "Privacy Act Part IIIA compliance mapping and control implementation for credit-related personal information",
+          "Documented procedures for collection, use, disclosure, storage, correction, and access of credit-related personal information aligned to Part IIIA",
+          "Third-party recipient governance including contractual obligations and monitoring for Part IIIA handling requirements",
+          "Periodic privacy compliance reviews/audits for credit-related personal information processing"
+        ],
+        "evidence": [
+          "Data inventory identifying credit-related personal information and processing purposes",
+          "Part IIIA requirements-to-controls mapping document and implementation status",
+          "Policies/procedures for handling credit-related personal information",
+          "Third-party agreements and due diligence records for recipients of credit-related personal information",
+          "Audit reports or compliance attestations covering Part IIIA requirements",
+          "Access logs and data handling records demonstrating operational adherence"
+        ]
+      },
+      {
+        "internal_rule_id": "IRM-008",
+        "source_rule_id": "RULE-008",
+        "source_rule_type": "procedural",
+        "audience": "RiskExecutiveLLM",
+        "statement": "IF personal information is beyond use AND irretrievable destruction is possible THEN Inherent Risk is Medium-High",
+        "Rules": "Personal information classified as beyond use is not irretrievably destroyed when destruction is possible (i.e., reasonable steps are not taken to irretrievably destroy it).",
+        "InherentRisk": "Medium-High",
+        "Impact": "High",
+        "Likelihood": "Medium",
+        "rationale": "Failure to irretrievably destroy beyond-use personal information when possible increases exposure to privacy breaches, unauthorized access, and regulatory non-compliance.",
+        "source_clause_refs": [
+          "11.39"
+        ],
+        "controls": [
+          "Data retention and disposal standard requiring timely identification and destruction of beyond-use personal information",
+          "Approved secure destruction methods (e.g., cryptographic erasure for encrypted data, secure wipe for end-user devices, certified shredding for physical media)",
+          "Periodic reviews of datasets/systems to identify beyond-use personal information",
+          "Disposition workflow with approvals and audit logging for destruction actions"
+        ],
+        "evidence": [
+          "Data retention schedule and disposal procedures",
+          "Inventory/register of personal information repositories with retention status",
+          "Destruction logs/audit trails evidencing irretrievable destruction events",
+          "Certificates of destruction from third-party disposal vendors (if applicable)",
+          "Records of periodic retention/disposal reviews and any exceptions granted"
+        ]
+      },
+      {
+        "internal_rule_id": "IRM-009",
+        "source_rule_id": "RULE-009",
+        "source_rule_type": "procedural",
+        "audience": "RiskExecutiveLLM",
+        "statement": "IF personal information is held in electronic form AND electronic destruction steps are not tailored to the specific storage hardware THEN Inherent Risk is Medium-High",
+        "Rules": "Personal information is stored electronically but destruction approach is not tailored to the storage hardware type (e.g., HDD/SSD/NAS/SAN/tape/cloud).",
+        "InherentRisk": "Medium-High",
+        "Impact": "High",
+        "Likelihood": "Medium",
+        "rationale": "Non-tailored destruction methods may fail to securely destroy personal information on certain media types, increasing exposure risk.",
+        "source_clause_refs": [
+          "APP 11 (APP Guidelines Chapter 11)"
+        ],
+        "controls": [
+          "Media sanitisation and disposal standard requiring hardware-specific destruction methods",
+          "Asset inventory tagging storage media type and end-of-life process",
+          "Secure wipe/cryptographic erase/degauss/physical destruction procedures by media type",
+          "Third-party disposal vendor due diligence and certificates of destruction"
+        ],
+        "evidence": [
+          "Documented media sanitisation/destruction procedure mapped to storage hardware types",
+          "Records of completed destruction actions (logs/tickets) including media type and method used",
+          "Certificates of destruction from disposal vendors",
+          "Asset inventory showing storage hardware type for media scheduled for destruction"
+        ]
+      },
+      {
+        "internal_rule_id": "IRM-010",
+        "source_rule_id": "RULE-010",
+        "source_rule_type": "procedural",
+        "audience": "RiskExecutiveLLM",
+        "statement": "IF the application handles personal information correction requests and does not correct the personal information as requested or notify the individual of refusal to correct THEN Inherent Risk is High",
+        "Rules": "Application processes personal information correction requests but lacks a process/feature to (a) correct the data as requested or (b) notify the individual of refusal to correct.",
+        "InherentRisk": "High",
+        "Impact": "High",
+        "Likelihood": "Medium",
+        "rationale": "Failure to action or formally refuse correction requests increases privacy breach exposure and regulatory non-compliance risk under APP 13.",
+        "source_clause_refs": [
+          "APP 13"
+        ],
+        "controls": [
+          "Documented data correction request workflow with defined SLAs",
+          "Capability to update personal information records and propagate changes to downstream systems",
+          "Standard refusal notification process with auditable communication logs",
+          "Case management/audit trail for correction requests and outcomes"
+        ],
+        "evidence": [
+          "Correction request procedure/runbook",
+          "System design or screenshots showing correction functionality and notification capability",
+          "Sample anonymized correction/refusal records with timestamps",
+          "Audit logs demonstrating receipt, action/refusal, and notification"
+        ]
+      },
+      {
+        "internal_rule_id": "IRM-011",
+        "source_rule_id": "RULE-011",
+        "source_rule_type": "procedural",
+        "audience": "RiskExecutiveLLM",
+        "statement": "IF personal information is no longer needed for any permitted purpose under the APPs AND it is not required to be retained by law or a court/tribunal order AND it is not contained in a Commonwealth record THEN Inherent Risk is High",
+        "Rules": "Personal information retained after it is no longer needed for any permitted APP purpose, without being destroyed or de-identified, where no legal/court/tribunal/Commonwealth record retention exception applies",
+        "InherentRisk": "High",
+        "Impact": "High",
+        "Likelihood": "Medium",
+        "rationale": "Unnecessary retention of personal information increases exposure and potential harm; failure to destroy or de-identify when no longer needed elevates privacy breach and non-compliance consequences.",
+        "source_clause_refs": [
+          "APP 11",
+          "APP 11.2",
+          "APP 11.2 (Guidelines 11.3)",
+          "APP 11.28",
+          "APP 11 (Chapter 11)"
+        ],
+        "controls": [
+          "Data retention schedule aligned to permitted purposes under APPs",
+          "Automated retention enforcement and deletion workflows",
+          "De-identification/anonymisation standards and tooling",
+          "Legal hold and exception management (law/court/tribunal orders, Commonwealth records)",
+          "Periodic reviews of retained personal information against purpose and retention requirements"
+        ],
+        "evidence": [
+          "Documented data retention and disposal policy mapping purposes to retention periods",
+          "System configuration showing retention/deletion jobs and execution logs",
+          "Records of de-identification processes and validation results",
+          "Register of legal holds/retention exceptions with approvals and timestamps",
+          "Periodic retention review reports and remediation tickets"
+        ]
+      },
+      {
+        "internal_rule_id": "IRM-012",
+        "source_rule_id": "RULE-012",
+        "source_rule_type": "procedural",
+        "audience": "RiskExecutiveLLM",
+        "statement": "IF the organisation does not respond to an access request within a reasonable period with either the requested personal information or a notice of refusal THEN Inherent Risk is Medium-High",
+        "Rules": "Access request response is not provided within a reasonable period and does not include either (a) access to requested personal information or (b) notice of refusal.",
+        "InherentRisk": "Medium-High",
+        "Impact": "Medium",
+        "Likelihood": "Medium",
+        "rationale": "Delayed or absent response to personal information access requests increases regulatory non-compliance exposure and customer harm risk.",
+        "source_clause_refs": [
+          "APP 12.4(a)(ii)"
+        ],
+        "controls": [
+          "Documented access request handling procedure with defined SLAs",
+          "Workflow/ticketing system to track access requests and deadlines",
+          "Standard response templates for providing access and for refusal notices",
+          "Periodic QA sampling/audit of access request timeliness and completeness"
+        ],
+        "evidence": [
+          "Access request logs/tickets showing request date and response date",
+          "Copies of responses providing access",
+          "Copies of refusal notices with dates sent",
+          "SLA reports/metrics for access request turnaround times",
+          "Procedure/policy for access request handling"
+        ]
+      },
+      {
+        "internal_rule_id": "IRM-013",
+        "source_rule_id": "RULE-013",
+        "source_rule_type": "procedural",
+        "audience": "RiskExecutiveLLM",
+        "statement": "IF a correction request (to correct a record or to associate a statement) is not responded to within 30 calendar days starting the day after receipt THEN Inherent Risk is Medium-High",
+        "Rules": "Correction request response time exceeds 30 calendar days (count starts day after request receipt)",
+        "InherentRisk": "Medium-High",
+        "Impact": "Medium",
+        "Likelihood": "Medium",
+        "rationale": "Delays beyond 30 days breach expected response time for correction requests under APP 13.5, increasing privacy compliance and customer harm exposure.",
+        "source_clause_refs": [
+          "APP 13.5"
+        ],
+        "controls": [
+          "Define and enforce SLA to respond to correction requests within 30 calendar days starting the day after receipt",
+          "Workflow/ticketing with automated due-date calculation and escalation before day 30",
+          "Central logging of receipt date/time and response date/time for correction requests"
+        ],
+        "evidence": [
+          "SLA/policy specifying 30-day response requirement and calculation method",
+          "Ticket/workflow records showing receipt date and response date for correction requests",
+          "Escalation logs/alerts demonstrating monitoring of approaching/exceeded 30-day deadlines",
+          "Periodic compliance reporting on correction request turnaround times"
+        ]
+      },
+      {
+        "internal_rule_id": "IRM-014",
+        "source_rule_id": "RULE-014",
+        "source_rule_type": "procedural",
+        "audience": "RiskExecutiveLLM",
+        "statement": "IF personal information (PI) is destroyed or de-identified after it is no longer needed AND the destruction/de-identification process is not performed securely to prevent unauthorised access or disclosure during disposal THEN Inherent Risk is Medium-High",
+        "Rules": "PI is destroyed or de-identified after it is no longer needed without secure disposal controls preventing unauthorised access or disclosure",
+        "InherentRisk": "Medium-High",
+        "Impact": "High",
+        "Likelihood": "Medium",
+        "rationale": "Insecure destruction or de-identification can lead to unauthorised access or disclosure of PI during disposal, creating significant privacy and security harm.",
+        "source_clause_refs": [
+          "11.9"
+        ],
+        "controls": [
+          "Secure data destruction and media sanitisation procedures (e.g., NIST 800-88 aligned)",
+          "Controlled disposal chain-of-custody for physical media and assets",
+          "Secure de-identification/anonymisation standards and validation",
+          "Access controls and monitoring during disposal activities",
+          "Vendor due diligence and contractual requirements for disposal providers"
+        ],
+        "evidence": [
+          "Documented PI retention and disposal schedule and procedures",
+          "Records/logs of destruction or sanitisation events (certificates of destruction, wipe logs)",
+          "De-identification method documentation and validation results",
+          "Chain-of-custody records for media disposal",
+          "Third-party disposal vendor contracts, due diligence, and audit reports"
+        ]
+      },
+      {
+        "internal_rule_id": "IRM-015",
+        "source_rule_id": "RULE-015",
+        "source_rule_type": "procedural",
+        "audience": "RiskExecutiveLLM",
+        "statement": "IF an application treats non-response, inactivity, or failure to object as consent to collect, use, disclose, or otherwise handle personal information THEN Inherent Risk is High",
+        "Rules": "Non-response/silence is used as the sole basis to infer user consent for handling personal information (no explicit affirmative consent recorded).",
+        "InherentRisk": "High",
+        "Impact": "High",
+        "Likelihood": "Medium",
+        "rationale": "Inferring consent from silence can lead to unlawful handling of personal information and customer harm; such patterns can occur in digital consent flows if not explicitly designed out.",
+        "source_clause_refs": [
+          "B.39"
+        ],
+        "controls": [
+          "Implement affirmative consent mechanisms (e.g., explicit opt-in) for any handling of personal information requiring consent.",
+          "Block processing unless an explicit consent record (timestamp, purpose, scope) exists.",
+          "Consent UX review and legal/privacy approval for consent flows.",
+          "Automated tests to ensure default states do not imply consent (no pre-ticked boxes; no consent on inactivity)."
+        ],
+        "evidence": [
+          "Consent records showing affirmative action captured (e.g., audit logs with user action, timestamp, purpose).",
+          "Screenshots/wireframes of consent capture screens demonstrating explicit opt-in.",
+          "System design/requirements stating silence is not treated as consent.",
+          "Test cases/results validating no processing occurs without explicit consent."
+        ]
+      },
+      {
+        "internal_rule_id": "IRM-016",
+        "source_rule_id": "RULE-016",
+        "source_rule_type": "procedural",
+        "audience": "RiskExecutiveLLM",
+        "statement": "IF an overseas recipient has limited technical and operational safeguards to protect privacy THEN Inherent Risk is High and increased due diligence is required before disclosure.",
+        "Rules": "Overseas recipient has limited technical and operational privacy safeguards (e.g., weak security controls, inadequate operational privacy processes, or low assurance).",
+        "InherentRisk": "High",
+        "Impact": "High",
+        "Likelihood": "Medium",
+        "rationale": "Limited safeguards at an overseas recipient increase the chance and potential severity of privacy compromise; APP entities are expected to take more rigorous reasonable steps in such cases.",
+        "source_clause_refs": [
+          "APP 8.1 (Guidelines 8.17)"
+        ],
+        "controls": [
+          "Enhanced third-party due diligence for overseas recipients (security/privacy assessment, control gap analysis, remediation commitments)",
+          "Contractual safeguards (privacy/security clauses, audit rights, incident notification, subprocessor controls)",
+          "Additional technical protections (encryption in transit/at rest, access controls, monitoring, data minimisation)",
+          "Senior risk approval for high-risk overseas disclosures"
+        ],
+        "evidence": [
+          "Overseas recipient due diligence report and risk rating",
+          "Completed privacy/security control assessment and identified gaps with remediation plan",
+          "Executed contract/DPA with required privacy and security clauses",
+          "Architecture/security design showing compensating technical controls",
+          "Approval record for increased due diligence decision"
+        ]
+      },
+      {
+        "internal_rule_id": "IRM-017",
+        "source_rule_id": "RULE-017",
+        "source_rule_type": "procedural",
+        "audience": "RiskExecutiveLLM",
+        "statement": "IF an application enables employees to access or disclose personal information during employment duties without an enforced authorisation control THEN Inherent Risk is High",
+        "Rules": "Employees can disclose personal information via the application without enforced authorisation (e.g., role-based access, approval workflow, policy enforcement, or technical controls)",
+        "InherentRisk": "High",
+        "Impact": "High",
+        "Likelihood": "Medium",
+        "rationale": "Unauthorised employee disclosure of personal information can cause significant privacy harm and regulatory exposure; without enforced authorisation controls, accidental or intentional disclosure is plausible.",
+        "source_clause_refs": [
+          "s 8(1)"
+        ],
+        "controls": [
+          "Role-based access control (RBAC)/least privilege for personal information",
+          "Segregation of duties and maker-checker approval for exports/shares",
+          "Data loss prevention (DLP) rules for email/web/print/export",
+          "Audit logging and monitoring of access/disclosure events",
+          "Employee privacy/security training and acceptable use policy acknowledgement"
+        ],
+        "evidence": [
+          "Access control matrix and RBAC configuration showing authorisation restrictions for personal information",
+          "Workflow/configuration evidence for approval controls on disclosure/export/share actions",
+          "DLP policy configuration and test results demonstrating blocking/quarantine of unauthorised disclosures",
+          "Sample audit logs and monitoring alerts for personal information access/disclosure",
+          "Training completion records and current policies governing personal information handling"
+        ]
+      },
+      {
+        "internal_rule_id": "IRM-018",
+        "source_rule_id": "RULE-018",
+        "source_rule_type": "procedural",
+        "audience": "RiskExecutiveLLM",
+        "statement": "IF personal information destruction steps are not tailored to the storage medium (hard copy vs electronic) THEN Inherent Risk is Medium",
+        "Rules": "Personal data destruction procedures must be appropriate to the storage medium (hard copy vs electronic).",
+        "InherentRisk": "Medium",
+        "Impact": "Medium",
+        "Likelihood": "Medium",
+        "rationale": "Inappropriate destruction methods for the storage medium increase the chance of incomplete destruction and subsequent unauthorized access or disclosure of personal information.",
+        "source_clause_refs": [
+          "11.36"
+        ],
+        "controls": [
+          "Documented media-specific data destruction standard (paper, removable media, disks, cloud storage)",
+          "Secure disposal process for hard copy (e.g., cross-cut shredding, certified destruction)",
+          "Secure electronic destruction process (e.g., cryptographic erasure, secure wipe, degauss where applicable)",
+          "Third-party destruction vendor due diligence and certificates of destruction"
+        ],
+        "evidence": [
+          "Media-specific data destruction policy/standard",
+          "Procedures/work instructions for paper and electronic destruction methods",
+          "Records/logs of destruction activities by medium",
+          "Certificates of destruction from vendors",
+          "Sampling/audit results demonstrating destruction method matched the storage medium"
+        ]
+      },
+      {
+        "internal_rule_id": "IRM-019",
+        "source_rule_id": "RULE-019",
+        "source_rule_type": "procedural",
+        "audience": "RiskExecutiveLLM",
+        "statement": "IF an application stores or processes beyond-use personal information without access controls, logs, and audit trails THEN Inherent Risk is High",
+        "Rules": "Application stores or processes beyond-use personal information and lacks access controls with logging and audit trails",
+        "InherentRisk": "High",
+        "Impact": "High",
+        "Likelihood": "Medium",
+        "rationale": "Absence of access controls and auditable logs increases risk of unauthorized access and undetected misuse of beyond-use personal information.",
+        "source_clause_refs": [
+          "11.39"
+        ],
+        "controls": [
+          "Role-based access control (RBAC) or least-privilege access enforcement",
+          "Centralized authentication/authorization (e.g., IAM) with periodic access reviews",
+          "Security event logging for access and administrative actions",
+          "Immutable audit trails with retention and monitoring/alerting"
+        ],
+        "evidence": [
+          "Access control policy/configuration (RBAC/IAM) showing least-privilege assignments",
+          "System/application audit log samples demonstrating capture of access and admin events",
+          "Audit trail retention/immutability configuration and log storage settings",
+          "Access review records and monitoring/alerting rules for anomalous access"
+        ]
+      },
+      {
+        "internal_rule_id": "IRM-020",
+        "source_rule_id": "RULE-020",
+        "source_rule_type": "procedural",
+        "audience": "RiskExecutiveLLM",
+        "statement": "IF the application intends to comply with APP 11.2 by using de-identification THEN Inherent Risk is Medium",
+        "Rules": "Application intends to meet APP 11.2 obligations via de-identification (rather than destruction)",
+        "InherentRisk": "Medium",
+        "Impact": "Medium",
+        "Likelihood": "Medium",
+        "rationale": "De-identification may be inappropriate for the circumstances and can leave residual re-identification risk if not assessed for suitability.",
+        "source_clause_refs": [
+          "APP 11.2 (Guidelines 11.42)"
+        ],
+        "controls": [
+          "Perform and document an appropriateness assessment for de-identification specific to the data types, context of use/disclosure, and re-identification threats before relying on de-identification for APP 11.2 compliance"
+        ],
+        "evidence": [
+          "Recorded de-identification appropriateness assessment/decision memo",
+          "Data flow and use-context documentation supporting the assessment",
+          "Risk assessment covering residual re-identification risk and assumptions"
+        ]
+      },
+      {
+        "internal_rule_id": "IRM-021",
+        "source_rule_id": "RULE-021",
+        "source_rule_type": "procedural",
+        "audience": "RiskExecutiveLLM",
+        "statement": "IF the application collects and/or holds personal information without assessing information security before collection and during collection/holding (including whether the information should be collected at all) THEN Inherent Risk is High",
+        "Rules": "Application collects and/or holds personal information and has no documented information security assessment performed prior to collection and during collection/holding (including necessity-to-collect assessment)",
+        "InherentRisk": "High",
+        "Impact": "High",
+        "Likelihood": "Medium",
+        "rationale": "Failure to assess security and necessity before and during personal information handling increases exposure to privacy breaches and unauthorized access while data is collected and held.",
+        "source_clause_refs": [
+          "11.9"
+        ],
+        "controls": [
+          "Pre-collection security and necessity assessment embedded in intake/solution design",
+          "Ongoing security risk assessment for personal information during collection and storage lifecycle",
+          "Formal approval gate requiring assessment completion before enabling collection"
+        ],
+        "evidence": [
+          "Documented pre-collection personal information security assessment (dated prior to go-live)",
+          "Necessity-to-collect justification and data minimization decision record",
+          "Periodic/trigger-based reassessment records covering collection and holding phases",
+          "Change-management records showing assessments updated when data handling changes"
+        ]
+      },
+      {
+        "internal_rule_id": "IRM-022",
+        "source_rule_id": "RULE-022",
+        "source_rule_type": "procedural",
+        "audience": "RiskExecutiveLLM",
+        "statement": "IF the application stores, processes, or transmits personal information without reasonable security steps to protect it from misuse, interference, loss, or unauthorised access/modification/disclosure (including via third parties) THEN Inherent Risk is High",
+        "Rules": "Application handles personal information and lacks proportionate security controls aligned to information sensitivity and entity context, including controls for third-party unauthorised access",
+        "InherentRisk": "High",
+        "Impact": "High",
+        "Likelihood": "Medium",
+        "rationale": "Unsecured personal information can lead to unauthorised access, modification, disclosure, loss, or misuse; sensitivity and context drive the reasonableness threshold and materially affect harm magnitude and exposure.",
+        "source_clause_refs": [
+          "APP 11",
+          "APP 11.1",
+          "10.6"
+        ],
+        "controls": [
+          "Information classification and handling standard for personal information",
+          "Access control (least privilege), MFA, and strong authentication for systems processing personal information",
+          "Encryption in transit and at rest for personal information based on sensitivity",
+          "Security monitoring, logging, and alerting for unauthorised access attempts",
+          "Secure configuration, vulnerability management, and patching for relevant assets",
+          "Data loss prevention and controlled data egress mechanisms",
+          "Third-party risk management and contractual security requirements for vendors with access to personal information",
+          "Incident response plan and breach response procedures for personal information",
+          "Backup, recovery, and integrity controls to prevent loss or interference"
+        ],
+        "evidence": [
+          "Data inventory indicating personal information processed/stored/transmitted by the application",
+          "Information classification and risk assessment documenting sensitivity and chosen controls",
+          "Access control lists/role design, MFA enforcement reports, and authentication configuration",
+          "Encryption configuration/screenshots/certificates and key management records",
+          "Central logging/SIEM onboarding evidence and alerting use-cases for unauthorised access",
+          "Vulnerability scan results, patch compliance reports, and secure baseline attestations",
+          "DLP policy configurations and egress approvals",
+          "Third-party due diligence artifacts, contracts/DPAs, and vendor security attestations",
+          "Incident response runbooks and records of tabletop exercises",
+          "Backup and restore test results and recovery procedures"
+        ]
+      },
+      {
+        "internal_rule_id": "IRM-023",
+        "source_rule_id": "RULE-023",
+        "source_rule_type": "procedural",
+        "audience": "RiskExecutiveLLM",
+        "statement": "IF the organisation instructs a third party to irretrievably destroy or de-identify personal information held on the third party\u2019s hardware AND the organisation does not take reasonable steps to verify completion THEN Inherent Risk is Medium-High",
+        "Rules": "Third-party destruction/de-identification instruction issued for personal information on third-party hardware without verification steps (e.g., attestation, certificate, audit evidence) confirming completion.",
+        "InherentRisk": "Medium-High",
+        "Impact": "High",
+        "Likelihood": "Medium",
+        "rationale": "Failure to verify third-party destruction/de-identification can result in continued retention/exposure of personal information beyond intended lifecycle, increasing privacy/security harm and regulatory risk.",
+        "source_clause_refs": [
+          "11.45",
+          "APP 11.2"
+        ],
+        "controls": [
+          "Third-party data destruction/de-identification verification procedure",
+          "Contractual requirement for destruction/de-identification confirmation (certificate/attestation)",
+          "Periodic third-party audits or right-to-audit for data handling and destruction processes"
+        ],
+        "evidence": [
+          "Destruction/de-identification certificate or written attestation from third party",
+          "Audit report or independent verification confirming destruction/de-identification",
+          "Records of verification steps performed (tickets, emails, sign-offs)",
+          "Updated data inventory showing completion date and method"
+        ]
+      },
+      {
+        "internal_rule_id": "IRM-024",
+        "source_rule_id": "RULE-024",
+        "source_rule_type": "procedural",
+        "audience": "RiskExecutiveLLM",
+        "statement": "IF personal information is proposed to be used or disclosed for a secondary purpose without consent AND consent impracticability/unreasonableness at the time is not assessed THEN Inherent Risk is High",
+        "Rules": "Secondary use/disclosure of personal information without consent occurs without a documented assessment that obtaining consent is unreasonable or impracticable at the time of the proposed use/disclosure",
+        "InherentRisk": "High",
+        "Impact": "High",
+        "Likelihood": "Medium",
+        "rationale": "Secondary use/disclosure without consent requires an assessment that consent is unreasonable or impracticable at the relevant time; omission increases privacy non-compliance and improper disclosure risk.",
+        "source_clause_refs": [
+          "s 16A(1), Item 1",
+          "7.26"
+        ],
+        "controls": [
+          "Require a documented impracticability/unreasonableness-of-consent assessment and approval before any secondary use/disclosure without consent",
+          "Embed a mandatory workflow gate in release/change process for any secondary-purpose use/disclosure"
+        ],
+        "evidence": [
+          "Completed and time-stamped consent impracticability/unreasonableness assessment record for the proposed secondary use/disclosure",
+          "Approval/audit trail showing assessment reviewed prior to use/disclosure",
+          "Process/workflow configuration demonstrating the assessment is a required precondition"
+        ]
+      },
+      {
+        "internal_rule_id": "IRM-025",
+        "source_rule_id": "RULE-025",
+        "source_rule_type": "procedural",
+        "audience": "RiskExecutiveLLM",
+        "statement": "IF an application collects, stores, processes, or transmits personal information on behalf of an APP entity AND the application (or its third-party/cloud provider) does not implement active security measures and provider security assurances to maintain effective control THEN Inherent Risk is High",
+        "Rules": "Application holds personal information and lacks active security measures and third-party/cloud provider security assurances to maintain effective control",
+        "InherentRisk": "High",
+        "Impact": "High",
+        "Likelihood": "Medium",
+        "rationale": "Personal information requires active security safeguards; absence of effective controls and provider assurances increases exposure to confidentiality breaches and loss of control when outsourced.",
+        "source_clause_refs": [
+          "APP 11",
+          "B.144"
+        ],
+        "controls": [
+          "Documented information security control set covering confidentiality, integrity, and availability for personal information",
+          "Third-party/cloud provider security due diligence and contractual security obligations (including right to audit/assurance reporting)",
+          "Ongoing monitoring of provider controls and security posture",
+          "Access controls, encryption, logging/monitoring, vulnerability management, and incident response coverage for personal information"
+        ],
+        "evidence": [
+          "Data inventory/classification showing personal information held and locations (including providers)",
+          "Security architecture/design and control implementation records for personal information",
+          "Third-party risk assessment results and executed contracts/DPAs with security clauses",
+          "Independent assurance reports (e.g., SOC 2/ISO 27001) or audit results for providers",
+          "Operational logs/alerts, vulnerability scan results, and incident response runbooks relevant to personal information systems"
+        ]
+      },
+      {
+        "internal_rule_id": "IRM-026",
+        "source_rule_id": "RULE-026",
+        "source_rule_type": "procedural",
+        "audience": "RiskExecutiveLLM",
+        "statement": "IF the application handles individual personal information access requests AND cannot support responding within APP 12 response time requirements THEN Inherent Risk is Medium-High",
+        "Rules": "Application supports receiving, tracking, and responding to individual access requests for personal information within APP 12 required timeframes",
+        "InherentRisk": "Medium-High",
+        "Impact": "Medium",
+        "Likelihood": "Medium",
+        "rationale": "Failure to meet APP 12 access request response time requirements can lead to privacy non-compliance, customer harm, and regulatory enforcement exposure.",
+        "source_clause_refs": [
+          "APP 12"
+        ],
+        "controls": [
+          "Access request intake and case management workflow with SLA timers aligned to APP 12",
+          "Automated deadline alerts/escalations and exception handling",
+          "Periodic SLA compliance monitoring and reporting",
+          "Documented procedures and training for access request handling"
+        ],
+        "evidence": [
+          "System design/operating procedures showing APP 12-aligned response time SLAs",
+          "Service desk/case management configuration showing timers, alerts, and escalations",
+          "Sample access request case records with timestamps demonstrating compliance",
+          "SLA performance reports/audit logs for access request response times"
+        ]
+      },
+      {
+        "internal_rule_id": "IRM-027",
+        "source_rule_id": "RULE-027",
+        "source_rule_type": "procedural",
+        "audience": "RiskExecutiveLLM",
+        "statement": "IF a technology application processes personal data AND lacks controls to audit, monitor, identify, and correct poor personal data quality (including staff training) THEN Inherent Risk is Medium-High",
+        "Rules": "Processes personal data without documented and implemented data quality audit/monitoring/correction practices and staff training for ongoing data quality management",
+        "InherentRisk": "Medium-High",
+        "Impact": "High",
+        "Likelihood": "Medium",
+        "rationale": "Absent ongoing data quality controls and training increases probability of inaccurate personal data being used or disclosed, causing material customer harm and regulatory exposure.",
+        "source_clause_refs": [
+          "10.8"
+        ],
+        "controls": [
+          "Documented data quality management policy and procedures for personal data",
+          "Automated and/or manual data quality monitoring (validation rules, completeness/accuracy checks)",
+          "Defined remediation workflow for correcting poor quality personal data (tickets, SLAs, approvals, audit trail)",
+          "Periodic data quality audits and reporting with KPIs",
+          "Role-based staff training on personal data quality obligations and processes"
+        ],
+        "evidence": [
+          "Data quality management policy/procedure documents",
+          "Data quality monitoring dashboards/reports and alerting configurations",
+          "Audit reports and data quality KPI trend reports",
+          "Sample remediation records showing identification, correction, and approval/audit trail",
+          "Training materials and completion records for relevant staff"
+        ]
+      },
+      {
+        "internal_rule_id": "IRM-028",
+        "source_rule_id": "RULE-028",
+        "source_rule_type": "procedural",
+        "audience": "RiskExecutiveLLM",
+        "statement": "IF the technology application processes personal information correction requests THEN Inherent Risk is Medium-High when it cannot respond within APP 13 response time requirements (paras 13.63\u201313.64)",
+        "Rules": "Application supports correction requests for personal information and response cannot be provided within APP 13 required timeframes",
+        "InherentRisk": "Medium-High",
+        "Impact": "Medium",
+        "Likelihood": "Medium",
+        "rationale": "Failure to meet APP 13 correction response time requirements increases privacy compliance exposure and customer harm risk for applications handling correction requests.",
+        "source_clause_refs": [
+          "APP 13 (paras 13.63\u201313.64)"
+        ],
+        "controls": [
+          "Define and implement correction request SLAs aligned to APP 13 timeframes",
+          "Workflow tracking and alerting for approaching/overdue correction request deadlines",
+          "Queue monitoring and capacity management for correction request handling",
+          "Periodic testing/assurance of correction request response timelines"
+        ],
+        "evidence": [
+          "Documented APP 13-aligned correction request SLA and procedures",
+          "System configuration/screenshots showing correction request workflow status and timestamps",
+          "Operational reports demonstrating correction requests responded to within required timeframes",
+          "Audit logs for sample correction requests showing receipt date, decision date, and completion date"
+        ]
+      },
+      {
+        "internal_rule_id": "IRM-029",
+        "source_rule_id": "RULE-029",
+        "source_rule_type": "compliance",
+        "audience": "EngineeringTeams",
+        "statement": "IF a technology application uses or discloses personal information for direct marketing THEN the individual has provided consent for that direct marketing use or disclosure.",
+        "Rules": "Use or disclosure of personal information for direct marketing occurs only when the individual has explicitly consented to that purpose.",
+        "InherentRisk": "NA",
+        "Impact": "NA",
+        "Likelihood": "NA",
+        "rationale": "APP 7 permits direct marketing use/disclosure of personal information only where the individual has consented for that purpose.",
+        "source_clause_refs": [
+          "APP 7 (guidelines, para 7.23 referenced)"
+        ],
+        "controls": [
+          "Consent management enforcing purpose-specific opt-in before enabling direct marketing communications",
+          "Access controls and data-use policy enforcement to prevent non-consented direct marketing",
+          "Audit logging for consent capture and direct marketing use/disclosure events"
+        ],
+        "evidence": [
+          "Consent records showing purpose-specific opt-in for direct marketing (timestamp, channel, version of notice)",
+          "System configuration/screenshots demonstrating direct marketing workflows are blocked without consent",
+          "Audit logs linking direct marketing campaigns/communications to consented individuals"
+        ]
+      },
+      {
+        "internal_rule_id": "IRM-030",
+        "source_rule_id": "RULE-030",
+        "source_rule_type": "compliance",
+        "audience": "EngineeringTeams",
+        "statement": "IF the application collects, uses, or discloses personal information based on individual consent THEN the application must implement practicable procedures and systems to obtain consent and record consent in a way that reduces doubt about whether consent was given.",
+        "Rules": "Application relies on individual consent for collection/use/disclosure of personal information; consent capture and consent-recording controls are implemented and create reliable, auditable records that reduce doubt.",
+        "InherentRisk": "NA",
+        "Impact": "NA",
+        "Likelihood": "NA",
+        "rationale": "Implements procedures and systems to obtain and record consent, with consent records sufficient to reduce doubt, per B.42.",
+        "source_clause_refs": [
+          "B.42"
+        ],
+        "controls": [
+          "Consent capture workflow (explicit consent UI/UX or equivalent documented process)",
+          "Consent recording/audit logging (timestamp, purpose, version, channel, user identifier)",
+          "Consent record retention and retrieval mechanism",
+          "Change control for consent language/versioning"
+        ],
+        "evidence": [
+          "System design/architecture documenting consent capture and storage",
+          "Screenshots or UI flows showing consent collection",
+          "Sample consent records/log extracts demonstrating recorded consent attributes",
+          "Data model/schema for consent records",
+          "Test cases/results verifying consent is obtained and recorded",
+          "Operational procedure/runbook for consent handling and retrieval"
+        ]
+      },
+      {
+        "internal_rule_id": "IRM-031",
+        "source_rule_id": "RULE-031",
+        "source_rule_type": "procedural",
+        "audience": "RiskExecutiveLLM",
+        "statement": "IF personal information is requested by a third party without a legal compulsion instrument THEN Inherent Risk is Medium-High",
+        "Rules": "Third-party request for personal information is treated as compelled disclosure or legally required without an applicable legal compulsion instrument (e.g., court order, subpoena, statutory notice).",
+        "InherentRisk": "Medium-High",
+        "Impact": "High",
+        "Likelihood": "Medium",
+        "rationale": "Treating discretionary third-party requests as legally compelled can lead to unauthorized disclosure of personal information and regulatory/privacy breach exposure.",
+        "source_clause_refs": [
+          "C.26"
+        ],
+        "controls": [
+          "Document and verify legal basis for any disclosure (e.g., court order/subpoena/statutory notice) prior to release",
+          "Maintain decision log distinguishing discretionary disclosures from compelled disclosures",
+          "Legal/Privacy review for third-party requests lacking clear compulsion authority"
+        ],
+        "evidence": [
+          "Third-party request intake records",
+          "Legal basis verification artifacts (court order/subpoena/statutory notice) or documented determination of no compulsion",
+          "Disclosure decision log and approvals",
+          "Policies/procedures defining compelled vs discretionary disclosure"
+        ]
+      },
+      {
+        "internal_rule_id": "IRM-032",
+        "source_rule_id": "RULE-032",
+        "source_rule_type": "procedural",
+        "audience": "RiskExecutiveLLM",
+        "statement": "IF staff regularly handle personal information AND appropriate supervision to reinforce APP 1.2 privacy practices, procedures, and systems is not applied THEN Inherent Risk is Medium-High",
+        "Rules": "Staff regularly handle personal information without appropriate supervision that reinforces APP 1.2 privacy practices, procedures, and systems",
+        "InherentRisk": "Medium-High",
+        "Impact": "High",
+        "Likelihood": "Medium",
+        "rationale": "Insufficient supervision over personnel handling personal information increases probability of privacy practice deviations and personal information mishandling, leading to potential privacy breaches and regulatory non-compliance under APP 1.2.",
+        "source_clause_refs": [
+          "APP 1.2"
+        ],
+        "controls": [
+          "Documented supervision model for personnel handling personal information (roles, responsibilities, frequency)",
+          "Mandatory privacy training and periodic refresher training aligned to APP 1.2",
+          "Manager review and attestations for staff handling personal information",
+          "Monitoring and QA checks on personal information handling activities",
+          "Incident escalation and corrective action process for privacy control failures"
+        ],
+        "evidence": [
+          "Org chart and RACI showing supervisory accountability for staff handling personal information",
+          "Supervision procedures and schedules (e.g., check-ins, audits, QA sampling plans)",
+          "Training completion records for privacy practices/procedures",
+          "Records of supervisory reviews, findings, and remediation actions",
+          "Privacy policy and procedures demonstrating APP 1.2 reinforcement mechanisms"
+        ]
+      },
+      {
+        "internal_rule_id": "IRM-033",
+        "source_rule_id": "RULE-033",
+        "source_rule_type": "procedural",
+        "audience": "RiskExecutiveLLM",
+        "statement": "IF personal information is collected from someone other than the individual without the individual\u2019s consent THEN Inherent Risk is High",
+        "Rules": "Personal information is collected from a third party (not the individual) and the individual\u2019s consent is not obtained prior to or at the time of collection",
+        "InherentRisk": "High",
+        "Impact": "High",
+        "Likelihood": "Medium",
+        "rationale": "Third-party collection without individual consent creates significant privacy, regulatory, and reputational exposure under APP 3.6; such collection patterns can occur in common onboarding/verification workflows if not controlled.",
+        "source_clause_refs": [
+          "APP 3.6"
+        ],
+        "controls": [
+          "Implement consent capture and verification controls for any third-party data collection workflows",
+          "Enforce policy and technical gating to block third-party collection unless consent status is recorded and valid",
+          "Maintain audit logging of consent capture, scope, and timestamp tied to each third-party collection event"
+        ],
+        "evidence": [
+          "System workflow/configuration showing third-party collection is blocked unless consent flag is present",
+          "Consent records (timestamp, method, scope) linked to third-party collection transactions",
+          "Audit logs demonstrating enforcement and periodic access/control reviews"
+        ]
+      },
+      {
+        "internal_rule_id": "IRM-034",
+        "source_rule_id": "RULE-034",
+        "source_rule_type": "procedural",
+        "audience": "RiskExecutiveLLM",
+        "statement": "IF a technology application uses or discloses personal information (excluding sensitive information) for direct marketing without meeting required consent/opt-out and communication conditions THEN Inherent Risk is High",
+        "Rules": "Uses/discloses personal information (excluding sensitive information) for direct marketing AND required consent/opt-out and communication conditions are not satisfied",
+        "InherentRisk": "High",
+        "Impact": "High",
+        "Likelihood": "Medium",
+        "rationale": "Direct marketing use/disclosure without required consent/opt-out and communication conditions increases privacy breach and regulatory non-compliance risk under APP 7.3.",
+        "source_clause_refs": [
+          "APP 7.3"
+        ],
+        "controls": [
+          "Direct marketing consent management and preference/opt-out enforcement",
+          "Marketing communications include clear opt-out and are honored promptly",
+          "Data classification to ensure sensitive information is excluded from direct marketing processing"
+        ],
+        "evidence": [
+          "Consent and preference records for marketing recipients",
+          "System configuration/screenshots showing opt-out collection and enforcement",
+          "Marketing message templates demonstrating required opt-out/communication elements",
+          "Data flow diagram showing sources and disclosures of personal information for direct marketing"
+        ]
+      },
+      {
+        "internal_rule_id": "IRM-035",
+        "source_rule_id": "RULE-035",
+        "source_rule_type": "procedural",
+        "audience": "RiskExecutiveLLM",
+        "statement": "IF personal information is disclosed to an overseas recipient without complying with APP 8.1 AND the specified consent condition is not satisfied OR the serious-threat condition is not satisfied THEN Inherent Risk is High",
+        "Rules": "Overseas disclosure of personal information without APP 8.1 where either (a) specified consent is absent OR (b) serious-threat exception conditions are not met",
+        "InherentRisk": "High",
+        "Impact": "High",
+        "Likelihood": "Medium",
+        "rationale": "Non-compliant overseas disclosure of personal information outside APP 8.1 exceptions creates high regulatory and customer harm exposure.",
+        "source_clause_refs": [
+          "APP 8.1; s 16A(1) Item 1"
+        ],
+        "controls": [
+          "Privacy/legal review and documented exception assessment prior to any overseas disclosure without APP 8.1",
+          "Capture and retain evidence of specified consent where relied upon",
+          "Serious-threat exception checklist and approval workflow"
+        ],
+        "evidence": [
+          "Record of overseas disclosure decision referencing APP 8.1 and s 16A(1) Item 1",
+          "Customer consent artefact (where applicable)",
+          "Completed serious-threat assessment and approval (where applicable)",
+          "Data transfer register entries for overseas recipients"
+        ]
+      },
+      {
+        "internal_rule_id": "IRM-036",
+        "source_rule_id": "RULE-036",
+        "source_rule_type": "compliance",
+        "audience": "EngineeringTeams",
+        "statement": "IF an application uses an overseas cloud provider to handle personal information THEN a binding contract MUST require the provider to handle that personal information only for the limited purposes of storage and enabling the APP entity to access it.",
+        "Rules": "Application uses an overseas cloud provider to handle personal information without a binding contract limiting handling purposes to storage and enabling APP entity access.",
+        "InherentRisk": "NA",
+        "Impact": "NA",
+        "Likelihood": "NA",
+        "rationale": "APP 8 requires a binding contract with overseas cloud providers limiting personal information handling to storage and access enablement only.",
+        "source_clause_refs": [
+          "APP 8"
+        ],
+        "controls": [
+          "Contractual clause restricting overseas cloud provider personal information handling to storage and access enablement only",
+          "Third-party risk management review and approval of cloud provider data processing terms"
+        ],
+        "evidence": [
+          "Executed cloud services agreement / data processing addendum covering personal information",
+          "Contract clause(s) explicitly limiting purposes to storage and enabling access",
+          "Vendor onboarding/TPRM approval record referencing APP 8 requirements"
+        ]
+      },
+      {
+        "internal_rule_id": "IRM-037",
+        "source_rule_id": "RULE-037",
+        "source_rule_type": "compliance",
+        "audience": "EngineeringTeams",
+        "statement": "IF an arrangement involves an overseas recipient handling bank data THEN the contract must require the overseas recipient to implement a data breach response plan that includes a mechanism to notify the APP entity when there are reasonable grounds to suspect a data breach",
+        "Rules": "Overseas recipient processes/stores/transmits bank data without a contractually required breach response plan including APP-entity notification mechanism upon reasonable grounds to suspect a data breach",
+        "InherentRisk": "NA",
+        "Impact": "NA",
+        "Likelihood": "NA",
+        "rationale": "Clause 11 requires contractual terms obligating the overseas recipient to maintain a breach response plan and notify the APP entity upon suspected data breach.",
+        "source_clause_refs": [
+          "Clause 11"
+        ],
+        "controls": [
+          "Third-party/overseas recipient contract template includes breach response plan and notification obligations",
+          "Contract review and approval process verifies breach notification clauses",
+          "Vendor governance attestation of breach response plan existence"
+        ],
+        "evidence": [
+          "Executed contract containing breach response plan and APP-entity notification mechanism clause",
+          "Vendor breach response plan document or policy excerpt referenced/attached in contract",
+          "Contract review checklist or legal/compliance sign-off record"
+        ]
+      },
+      {
+        "internal_rule_id": "IRM-038",
+        "source_rule_id": "RULE-038",
+        "source_rule_type": "procedural",
+        "audience": "RiskExecutiveLLM",
+        "statement": "IF personal information is disclosed to an overseas recipient without complying with APP 8.1 AND the individual is expressly informed that APP 8.1 will not apply AND the individual consents THEN Inherent Risk is Medium-High",
+        "Rules": "Overseas disclosure of personal information without APP 8.1 compliance occurs unless the individual is expressly informed APP 8.1 will not apply and provides consent.",
+        "InherentRisk": "Medium-High",
+        "Impact": "High",
+        "Likelihood": "Medium",
+        "rationale": "Overseas disclosure without APP 8.1 accountability can create significant privacy harm and regulatory exposure; obtaining explicit notice and consent reduces likelihood but residual risk remains material.",
+        "source_clause_refs": [
+          "APP 8.2(b)"
+        ],
+        "controls": [
+          "Consent management with explicit APP 8.1 non-application notice for overseas disclosures",
+          "Workflow gate preventing overseas disclosure unless consent + notice captured",
+          "Record retention of consent and notice presented"
+        ],
+        "evidence": [
+          "Copy of notice text stating APP 8.1 will not apply",
+          "Consent records linked to the individual and disclosure event (timestamp, channel, version)",
+          "System/workflow logs showing enforcement (block/release) for overseas disclosures"
+        ]
+      },
+      {
+        "internal_rule_id": "IRM-039",
+        "source_rule_id": "RULE-039",
+        "source_rule_type": "procedural",
+        "audience": "RiskExecutiveLLM",
+        "statement": "IF an application discloses personal information to an overseas recipient based on an overseas jurisdiction requirement/authorisation without complying with APP 8.1 THEN Inherent Risk is High",
+        "Rules": "Discloses personal information overseas relying on overseas legal requirement/authorisation and does not comply with APP 8.1",
+        "InherentRisk": "High",
+        "Impact": "High",
+        "Likelihood": "Medium",
+        "rationale": "Overseas disclosure of personal information without meeting APP 8.1 increases likelihood of privacy breach and regulatory non-compliance.",
+        "source_clause_refs": [
+          "APP 8.2(c)"
+        ],
+        "controls": [
+          "Overseas disclosure governance requiring APP 8.1 assessment and approval",
+          "Legal/compliance sign-off for cross-border disclosures",
+          "Data transfer register with jurisdictional basis and APP 8.1 compliance status",
+          "Periodic audit of cross-border data flows and legal bases"
+        ],
+        "evidence": [
+          "Documented APP 8.1 assessment for each overseas disclosure",
+          "Cross-border data flow diagrams and transfer register entries",
+          "Legal advice or compliance approvals confirming APP 8.1 compliance",
+          "Audit logs or control attestations showing enforcement of approval workflow"
+        ]
+      },
+      {
+        "internal_rule_id": "IRM-040",
+        "source_rule_id": "RULE-040",
+        "source_rule_type": "procedural",
+        "audience": "RiskExecutiveLLM",
+        "statement": "IF the application processes or stores personal information AND does not implement reasonable, circumstance-tailored security controls proportional to data sensitivity and breach consequences THEN Inherent Risk is High",
+        "Rules": "Application processes or stores personal information without reasonable, circumstance-tailored security steps proportional to entity nature, data sensitivity, potential breach consequences, practicality, and privacy impacts",
+        "InherentRisk": "High",
+        "Impact": "High",
+        "Likelihood": "Medium",
+        "rationale": "Inadequate, non-tailored security for personal information elevates the potential severity of privacy harm and regulatory exposure; likelihood is moderate given common threat activity and varying control maturity.",
+        "source_clause_refs": [
+          "11.7"
+        ],
+        "controls": [
+          "Documented risk-based security control framework for personal information (aligned to sensitivity and breach consequence)",
+          "Data classification and handling requirements for personal information",
+          "Access controls (least privilege, MFA) for personal information repositories",
+          "Encryption in transit and at rest for personal information where practicable",
+          "Security monitoring and logging for personal information access and changes",
+          "Secure SDLC and vulnerability management for systems handling personal information",
+          "Incident response and breach management procedures covering personal information"
+        ],
+        "evidence": [
+          "Data inventory identifying personal information processed/stored by the application",
+          "Security risk assessment demonstrating tailoring to data sensitivity, breach consequences, practicality, and privacy impacts",
+          "Control design/implementation artifacts (architecture diagrams, configuration baselines, encryption settings)",
+          "Access control reviews and MFA enforcement reports",
+          "Vulnerability scan results and remediation records",
+          "Security monitoring/logging configurations and sample alerts",
+          "Incident response plan and test/exercise records relevant to personal information"
+        ]
+      },
+      {
+        "internal_rule_id": "IRM-041",
+        "source_rule_id": "RULE-041",
+        "source_rule_type": "procedural",
+        "audience": "RiskExecutiveLLM",
+        "statement": "IF the application lacks documented and implemented controls to prevent, detect, and respond to data breaches (where relevant) THEN Inherent Risk is High",
+        "Rules": "Application does not have documented and implemented data breach prevention, detection, and incident response controls (where relevant)",
+        "InherentRisk": "High",
+        "Impact": "High",
+        "Likelihood": "Medium",
+        "rationale": "Absence of prevention/detection/response controls increases exposure to personal data breaches and delays containment and remediation.",
+        "source_clause_refs": [
+          "11.8"
+        ],
+        "controls": [
+          "Data breach prevention controls (e.g., access control, encryption, secure configuration) implemented",
+          "Detection and monitoring controls (e.g., logging, alerting, anomaly detection) implemented",
+          "Incident response and data breach response plan (including escalation, containment, notification readiness) documented and tested"
+        ],
+        "evidence": [
+          "Security control design and implementation documentation",
+          "Monitoring/logging configuration and alert runbooks",
+          "Incident response plan, playbooks, and tabletop/test results",
+          "Records of security incidents and post-incident reviews"
+        ]
+      },
+      {
+        "internal_rule_id": "IRM-042",
+        "source_rule_id": "RULE-042",
+        "source_rule_type": "procedural",
+        "audience": "RiskExecutiveLLM",
+        "statement": "IF physical security measures are not implemented to protect information and related assets where relevant THEN Inherent Risk is Medium",
+        "Rules": "Physical security measures to protect information and related assets are not implemented where relevant",
+        "InherentRisk": "Medium",
+        "Impact": "Medium",
+        "Likelihood": "Medium",
+        "rationale": "Absence of reasonable physical security measures increases exposure to loss, theft, tampering, or unauthorized physical access to information assets.",
+        "source_clause_refs": [
+          "11.8"
+        ],
+        "controls": [
+          "Physical access controls (badging/biometrics) for facilities and data centers",
+          "Visitor management and escort procedures",
+          "Secure storage for sensitive media and documents",
+          "CCTV/monitoring and intrusion detection",
+          "Environmental protections (locks, cages, alarms) for critical equipment"
+        ],
+        "evidence": [
+          "Physical security policy/standard and site procedures",
+          "Data center/facility access logs and badge reports",
+          "Visitor logs and escort records",
+          "CCTV coverage maps and retention settings",
+          "Audit/inspection reports or third-party physical security assessment results"
+        ]
+      },
+      {
+        "internal_rule_id": "IRM-043",
+        "source_rule_id": "RULE-043",
+        "source_rule_type": "procedural",
+        "audience": "RiskExecutiveLLM",
+        "statement": "IF de-identifying electronic personal information is appropriate for the application\u2019s processing purpose THEN Inherent Risk is Medium-High",
+        "Rules": "De-identification of electronic personal information is appropriate for the application\u2019s processing purpose and the application does not implement reasonable steps to de-identify that personal information",
+        "InherentRisk": "Medium-High",
+        "Impact": "High",
+        "Likelihood": "Medium",
+        "rationale": "Failure to take reasonable steps to de-identify personal information when appropriate increases exposure in the event of misuse or breach and may lead to material privacy harm and regulatory impact.",
+        "source_clause_refs": [
+          "Paragraph 11.38"
+        ],
+        "controls": [
+          "Data classification and handling standard requiring de-identification/pseudonymisation where appropriate",
+          "De-identification standard (approved techniques, k-anonymity/differential privacy where applicable)",
+          "Privacy impact assessment triggers for datasets containing personal information",
+          "Data minimisation and purpose limitation controls",
+          "Periodic review of datasets to ensure de-identification remains effective"
+        ],
+        "evidence": [
+          "Documented assessment showing when de-identification is appropriate (PIA/DPIA or equivalent)",
+          "Technical design showing de-identification method(s) applied (tokenisation/pseudonymisation/aggregation/masking)",
+          "Data flow diagrams indicating where personal information is transformed/de-identified",
+          "Test results/validation reports demonstrating de-identification effectiveness",
+          "Operational procedure/runbook for de-identification and re-identification access controls"
+        ]
+      },
+      {
+        "internal_rule_id": "IRM-044",
+        "source_rule_id": "RULE-044",
+        "source_rule_type": "procedural",
+        "audience": "RiskExecutiveLLM",
+        "statement": "IF a correction request is received THEN the technology application must search all records it possesses or controls to determine whether the personal information requested to be corrected is contained in those records.",
+        "Rules": "Correction request received and application fails to search all records it possesses or controls for the personal information subject to the correction request.",
+        "InherentRisk": "Medium",
+        "Impact": "Medium",
+        "Likelihood": "Medium",
+        "rationale": "Failure to search controlled/possessed records upon a correction request increases risk of inaccurate personal information being retained and regulatory non-compliance with APP 13.",
+        "source_clause_refs": [
+          "APP 13"
+        ],
+        "controls": [
+          "Documented correction request handling procedure includes record search across all repositories under application control",
+          "Technical capability to query/index all in-scope data stores (including backups/archives where applicable)",
+          "Audit logging of search actions performed for each correction request"
+        ],
+        "evidence": [
+          "Correction request workflow/runbook showing mandatory record search step",
+          "System inventory/data map identifying all records possessed or controlled by the application",
+          "Audit logs or tickets demonstrating searches executed for sample correction requests"
+        ]
+      },
+      {
+        "internal_rule_id": "IRM-045",
+        "source_rule_id": "RULE-045",
+        "source_rule_type": "compliance",
+        "audience": "EngineeringTeams",
+        "statement": "IF additional information or explanation is required to assess an individual\u2019s correction request THEN the application must clearly explain what additional information is needed and why the information already held is insufficient to act on the request.",
+        "Rules": "Additional information or explanation is required to assess an individual\u2019s correction request.",
+        "InherentRisk": "NA",
+        "Impact": "NA",
+        "Likelihood": "NA",
+        "rationale": "Ensures compliance with APP 13 by providing clear, specific explanations when a correction request cannot be actioned using information already held.",
+        "source_clause_refs": [
+          "APP 13 (APP Guidelines Chapter 13)"
+        ],
+        "controls": [
+          "Standard correction request workflow includes a structured 'more information required' response template",
+          "System enforces mandatory fields: required additional information and reason existing information is insufficient",
+          "Quality assurance review of correction request communications"
+        ],
+        "evidence": [
+          "Screenshots or exported templates of correction request 'additional information required' communications",
+          "System configuration showing mandatory fields for 'needed information' and 'insufficiency reason'",
+          "Sample correspondence logs/audit trail for correction requests requiring additional information"
+        ]
+      },
+      {
+        "internal_rule_id": "IRM-046",
+        "source_rule_id": "RULE-046",
+        "source_rule_type": "procedural",
+        "audience": "RiskExecutiveLLM",
+        "statement": "IF a third party holds an individual\u2019s personal information THEN Inherent Risk is Medium (individual may request that third party to correct the information).",
+        "Rules": "Third party holds an individual\u2019s personal information (outside the bank system boundary) and the bank\u2019s process does not facilitate or inform the individual of the ability to request correction directly from that third party.",
+        "InherentRisk": "Medium",
+        "Impact": "Medium",
+        "Likelihood": "Medium",
+        "rationale": "Failure to recognize and operationalize the individual\u2019s separate right to request correction from the third party can lead to incomplete correction pathways and increased privacy compliance exposure.",
+        "source_clause_refs": [
+          "APP 13 (APP Guidelines Ch 13)"
+        ],
+        "controls": [
+          "Privacy rights request procedure includes third-party correction pathway",
+          "Third-party management process includes correction/referral mechanism for data subjects",
+          "Customer-facing privacy notice or workflow provides guidance for third-party-held data correction requests"
+        ],
+        "evidence": [
+          "Documented privacy request SOP covering third-party-held personal information correction requests",
+          "Customer support scripts or portal content showing referral/assistance for third-party correction requests",
+          "Third-party contract/DPA clauses or operational runbooks supporting correction requests and referrals",
+          "Ticketing/workflow records demonstrating handling of correction requests involving third parties"
+        ]
+      },
+      {
+        "internal_rule_id": "IRM-047",
+        "source_rule_id": "RULE-047",
+        "source_rule_type": "compliance",
+        "audience": "EngineeringTeams",
+        "statement": "IF an APP entity refuses a request to correct personal information THEN the APP entity must provide the requester with an explanation of the applicable reasons for the refusal, including any specified grounds where relevant.",
+        "Rules": "Refusal of a personal information correction request does not trigger an explanation to the requester that states the applicable reasons for refusal (including specified grounds where relevant).",
+        "InherentRisk": "NA",
+        "Impact": "NA",
+        "Likelihood": "NA",
+        "rationale": "Ensures compliance with APP 13 obligations to explain reasons when refusing correction requests.",
+        "source_clause_refs": [
+          "APP 13 (APP Guidelines, Ch 13)"
+        ],
+        "controls": [
+          "Correction request handling procedure includes mandatory refusal-reason capture and notification step",
+          "Standardized refusal response templates referencing applicable refusal grounds",
+          "Workflow validation preventing closure of refused correction requests without documented reasons sent to requester"
+        ],
+        "evidence": [
+          "Sample of refused correction request cases showing reasons provided to requester",
+          "System/workflow screenshots or logs demonstrating mandatory fields for refusal reasons and notification sent",
+          "Refusal communication templates and related procedure documentation"
+        ]
+      },
+      {
+        "internal_rule_id": "IRM-048",
+        "source_rule_id": "RULE-048",
+        "source_rule_type": "procedural",
+        "audience": "RiskExecutiveLLM",
+        "statement": "IF the application retains personal information without an active assessment that retention is permitted THEN Inherent Risk is Medium-High",
+        "Rules": "Retains personal information and lacks documented active consideration/assessment of whether retention is permitted (e.g., APP 11 retention assessment).",
+        "InherentRisk": "Medium-High",
+        "Impact": "High",
+        "Likelihood": "Medium",
+        "rationale": "Failure to actively assess permissibility of retaining personal information increases privacy non-compliance exposure and potential customer harm.",
+        "source_clause_refs": [
+          "APP 11"
+        ],
+        "controls": [
+          "Personal information retention permissibility assessment process",
+          "Data inventory and retention schedule governance",
+          "Periodic privacy compliance review for retained personal information"
+        ],
+        "evidence": [
+          "Documented retention permissibility assessment for each personal information dataset",
+          "Approved retention schedule referencing legal/operational basis",
+          "Records of periodic reviews and outcomes (e.g., tickets, audit logs, sign-offs)"
+        ]
+      },
+      {
+        "internal_rule_id": "IRM-049",
+        "source_rule_id": "RULE-049",
+        "source_rule_type": "procedural",
+        "audience": "RiskExecutiveLLM",
+        "statement": "IF a personal information access request is made anonymously AND dealing with the request anonymously would be impracticable THEN Inherent Risk is Medium",
+        "Rules": "Anonymous personal information access request where fulfilling the request anonymously is impracticable (practicability assessment required)",
+        "InherentRisk": "Medium",
+        "Impact": "Medium",
+        "Likelihood": "Medium",
+        "rationale": "Anonymous access requests can create operational, verification, and delivery constraints; where impracticable, refusal is permissible but requires a practicability assessment to avoid inappropriate disclosure or non-compliant handling.",
+        "source_clause_refs": [
+          "APP 12 (Guidelines); APP 2 (referenced)"
+        ],
+        "controls": [
+          "Documented practicability assessment criteria for anonymous access requests",
+          "Workflow decision point to approve/refuse anonymous access requests based on practicability",
+          "Standard operating procedure for recording refusal reasons and alternate options (e.g., requesting identification)"
+        ],
+        "evidence": [
+          "Completed practicability assessment record for each refused/processed anonymous access request",
+          "System/workflow logs showing decision outcome (processed anonymously vs refused)",
+          "Policy/procedure document covering anonymous access request handling"
+        ]
+      },
+      {
+        "internal_rule_id": "IRM-050",
+        "source_rule_id": "RULE-050",
+        "source_rule_type": "procedural",
+        "audience": "RiskExecutiveLLM",
+        "statement": "IF the application collects personal information that is not required or reasonably necessary for a current function or activity (e.g., collected for possible future use or database storage) THEN Inherent Risk is High",
+        "Rules": "Application collects personal information without a current, required/reasonably necessary purpose (future-use or speculative collection).",
+        "InherentRisk": "High",
+        "Impact": "High",
+        "Likelihood": "Medium",
+        "rationale": "Collecting personal information without a current, necessary purpose increases privacy breach exposure and regulatory non-compliance risk.",
+        "source_clause_refs": [
+          "APP 3 (Guidelines 3.21)",
+          "APP 3.2 (guidelines para 3.19)"
+        ],
+        "controls": [
+          "Data minimisation control: collect only personal information required/reasonably necessary for a current function/activity",
+          "Purpose specification and validation at collection (documented current purpose)",
+          "Pre-collection privacy/legal review for new data elements",
+          "Periodic data inventory review to identify and remove speculative/future-use data collection"
+        ],
+        "evidence": [
+          "Data collection specification listing each personal data element mapped to a current business function/activity",
+          "Data inventory/ROPA entries showing purpose and necessity justification",
+          "Screenshots/API schemas/forms demonstrating only necessary fields are collected",
+          "Design/requirements artefacts indicating prohibition of 'future use' collection",
+          "Review/approval records from privacy/legal for new or changed data collection"
+        ]
+      },
+      {
+        "internal_rule_id": "IRM-051",
+        "source_rule_id": "RULE-051",
+        "source_rule_type": "procedural",
+        "audience": "RiskExecutiveLLM",
+        "statement": "IF an access or correction request is received THEN the 30-day response period must be calculated starting from the day after receipt (non-compliance indicates Inherent Risk is Medium).",
+        "Rules": "Access or correction request response clock starts on the day after the request is received (not the day of receipt).",
+        "InherentRisk": "Medium",
+        "Impact": "Medium",
+        "Likelihood": "Medium",
+        "rationale": "Incorrect calculation of the statutory 30-day response period can cause late responses to access/correction requests and trigger privacy obligations breach exposure.",
+        "source_clause_refs": [
+          "APP 12.4(a)(i)",
+          "APP 13.5"
+        ],
+        "controls": [
+          "Request intake timestamping and immutable audit log",
+          "Workflow SLA configuration to start countdown T+1 day from receipt timestamp",
+          "Automated alerts/escalations before 30-day deadline",
+          "Periodic monitoring of response timeliness against receipt timestamps"
+        ],
+        "evidence": [
+          "System configuration/screenshots showing SLA clock start set to T+1 day",
+          "Sample request records with receipt timestamp and computed due date",
+          "Audit logs demonstrating due-date calculation logic",
+          "SLA/operational reports showing on-time response performance"
+        ]
+      },
+      {
+        "internal_rule_id": "IRM-052",
+        "source_rule_id": "RULE-052",
+        "source_rule_type": "procedural",
+        "audience": "RiskExecutiveLLM",
+        "statement": "IF a technology application requires individuals to follow a particular procedure to request access to or correction of personal information THEN Inherent Risk is Medium-High",
+        "Rules": "Application mandates a specific procedure (e.g., specific form/channel/steps) for individuals to submit access or correction requests for personal information",
+        "InherentRisk": "Medium-High",
+        "Impact": "Medium",
+        "Likelihood": "Medium",
+        "rationale": "Mandating a specific procedure can impede APP 12/13 access and correction rights and create non-compliance and customer harm exposure.",
+        "source_clause_refs": [
+          "Chapter 12 (APP 12)",
+          "Chapter 13 (APP 13)"
+        ],
+        "controls": [
+          "Provide multiple accessible channels for access/correction requests (e.g., online, email, phone, mail)",
+          "Document and test that access/correction requests can be made without enforcing a single prescribed procedure",
+          "Staff and system training/UX guidance to avoid gating requests behind mandatory workflows"
+        ],
+        "evidence": [
+          "User journey screenshots or UX specifications showing available request channels",
+          "Policy/procedure stating individuals are not required to follow a particular procedure to make access/correction requests",
+          "Test cases/results demonstrating requests can be initiated without mandatory forms or fixed steps",
+          "Customer support scripts/knowledge base articles describing how requests are accepted"
+        ]
+      },
+      {
+        "internal_rule_id": "IRM-053",
+        "source_rule_id": "RULE-053",
+        "source_rule_type": "procedural",
+        "audience": "RiskExecutiveLLM",
+        "statement": "IF an APP entity uses or discloses personal information for a secondary purpose without the individual\u2019s consent THEN Inherent Risk is High",
+        "Rules": "Secondary use or disclosure of personal information occurs without documented individual consent",
+        "InherentRisk": "High",
+        "Impact": "High",
+        "Likelihood": "Medium",
+        "rationale": "Secondary use/disclosure of personal information without consent is a breach of APP 6 permitted grounds and can drive regulatory action, customer harm, and remediation obligations.",
+        "source_clause_refs": [
+          "APP 6 (Key points)",
+          "APP 6.1(a)",
+          "Paragraph 6.15"
+        ],
+        "controls": [
+          "Consent management and recording controls for secondary purposes",
+          "Policy-based access and disclosure approval workflow",
+          "Purpose limitation tagging and enforcement",
+          "Periodic audits of secondary use/disclosure events"
+        ],
+        "evidence": [
+          "Consent records linked to secondary purposes (timestamps, scope, withdrawal status)",
+          "System logs of disclosures with stated purpose and consent reference",
+          "Privacy impact assessment or data use register entries for secondary purposes",
+          "Exception/approval records for secondary disclosure requests"
+        ]
+      },
+      {
+        "internal_rule_id": "IRM-054",
+        "source_rule_id": "RULE-054",
+        "source_rule_type": "procedural",
+        "audience": "RiskExecutiveLLM",
+        "statement": "IF personal information is contained in a Commonwealth record THEN the duty to take reasonable steps to destroy or de-identify the personal information does not apply",
+        "Rules": "Personal information is contained in a Commonwealth record",
+        "InherentRisk": "Low",
+        "Impact": "NA",
+        "Likelihood": "NA",
+        "rationale": "APP 11.2 provides an exemption from the destroy or de-identify requirement where the information is contained in a Commonwealth record.",
+        "source_clause_refs": [
+          "APP 11.2 (Guidelines 11.3)",
+          "11.24"
+        ],
+        "controls": [
+          "Data classification includes a flag for Commonwealth record status",
+          "Records management procedure documents exemption handling under APP 11.2",
+          "Retention/destruction workflows bypass destroy/de-identify steps when Commonwealth record flag is set"
+        ],
+        "evidence": [
+          "Register or metadata indicating the information is contained in a Commonwealth record",
+          "Documented retention and disposal procedure referencing APP 11.2 exemption",
+          "System configuration or workflow rules showing exemption logic for Commonwealth records"
+        ]
+      },
+      {
+        "internal_rule_id": "IRM-055",
+        "source_rule_id": "RULE-055",
+        "source_rule_type": "procedural",
+        "audience": "RiskExecutiveLLM",
+        "statement": "IF the application handles privacy access requests (APP 12) and does not meet APP 12 minimum access requirements (including required response timeframes and manner of providing access) THEN Inherent Risk is High",
+        "Rules": "Application handles APP 12 access requests but does not comply with APP 12 minimum access requirements (response timeframes and manner of providing access)",
+        "InherentRisk": "High",
+        "Impact": "High",
+        "Likelihood": "Medium",
+        "rationale": "Failure to meet statutory minimum access requirements for access requests can lead to regulatory non-compliance and customer harm; operational breaches are plausible without defined and implemented request handling processes.",
+        "source_clause_refs": [
+          "APP 12"
+        ],
+        "controls": [
+          "Documented APP 12 access request procedure with defined timeframes and delivery methods",
+          "Workflow/ticketing SLA monitoring for access request response timeframes",
+          "Standard operating procedures for identity verification and secure provision of access",
+          "Quality assurance checks on completeness and manner of access provided",
+          "Training for staff handling access requests"
+        ],
+        "evidence": [
+          "APP 12 access request policy/procedure and SLA definitions",
+          "Access request workflow configuration and SLA reports",
+          "Sample completed access request files showing response timeframe and manner of access",
+          "Audit logs evidencing access provision and secure delivery",
+          "Training completion records for personnel handling access requests"
+        ]
+      },
+      {
+        "internal_rule_id": "IRM-056",
+        "source_rule_id": "RULE-056",
+        "source_rule_type": "procedural",
+        "audience": "RiskExecutiveLLM",
+        "statement": "IF a personal information correction request is made under APP 13 and the requester\u2019s identity/authority is not verified as the individual concerned or an authorised representative THEN Inherent Risk is High",
+        "Rules": "APP 13 correction request processed without verifying requester is the individual or an authorised representative",
+        "InherentRisk": "High",
+        "Impact": "High",
+        "Likelihood": "Medium",
+        "rationale": "Unauthorised correction requests can lead to improper alteration of personal information and regulatory non-compliance under APP 13.",
+        "source_clause_refs": [
+          "APP 13"
+        ],
+        "controls": [
+          "Requester identity verification prior to actioning correction requests",
+          "Authorised representative validation (e.g., power of attorney/letter of authority)",
+          "Workflow gating to prevent processing until verification is complete",
+          "Audit logging of verification outcomes and evidence"
+        ],
+        "evidence": [
+          "Identity verification records for the requester",
+          "Authorisation documentation for representatives",
+          "System/workflow logs showing verification completed before correction actioned",
+          "Audit trail of correction request, decision, and changes made"
+        ]
+      },
+      {
+        "internal_rule_id": "IRM-057",
+        "source_rule_id": "RULE-057",
+        "source_rule_type": "procedural",
+        "audience": "RiskExecutiveLLM",
+        "statement": "IF a technology application retains personal information that is no longer required for a permitted purpose THEN Inherent Risk is Medium-High",
+        "Rules": "Personal information is stored/retained beyond the period it is needed for a permitted purpose and is not destroyed or de-identified in accordance with APP 11.2.",
+        "InherentRisk": "Medium-High",
+        "Impact": "High",
+        "Likelihood": "Medium",
+        "rationale": "Unnecessary retention of personal information increases exposure to privacy breach and non-compliance; reasonable destruction or de-identification steps are required when information is no longer needed.",
+        "source_clause_refs": [
+          "APP 13; APP 11.2"
+        ],
+        "controls": [
+          "Periodic personal information retention/necessity review",
+          "Data minimisation and retention schedule enforcement",
+          "Secure destruction process",
+          "De-identification/anonymisation process",
+          "Records of disposal and de-identification actions"
+        ],
+        "evidence": [
+          "Documented retention schedule and permitted purpose mapping",
+          "Records of periodic review confirming continued need or disposal decisions",
+          "Logs/attestations of destruction or de-identification activities",
+          "System configuration showing automated retention/deletion where applicable"
+        ]
+      },
+      {
+        "internal_rule_id": "IRM-058",
+        "source_rule_id": "RULE-058",
+        "source_rule_type": "procedural",
+        "audience": "RiskExecutiveLLM",
+        "statement": "IF the application initiates correction of personal information without first confirming the information is inaccurate THEN Inherent Risk is Medium-High",
+        "Rules": "Application corrects/updates personal information without validating and recording that the existing information is incorrect (e.g., verification workflow, evidence capture, decision log) prior to making the change",
+        "InherentRisk": "Medium-High",
+        "Impact": "High",
+        "Likelihood": "Medium",
+        "rationale": "Correcting personal information without first confirming inaccuracy increases the risk of unauthorized/incorrect amendments, privacy harm, and non-compliance with APP 13 requirements.",
+        "source_clause_refs": [
+          "APP 13 (APP Guidelines paras 13.30\u201313.41 referenced)"
+        ],
+        "controls": [
+          "Pre-correction verification and approval workflow for personal information changes",
+          "Mandatory evidence capture supporting inaccuracy determination (e.g., customer documentation, authoritative source validation)",
+          "Audit logging of correction requests, verification outcomes, approver identity, and timestamps",
+          "Role-based access control and segregation of duties for data correction activities"
+        ],
+        "evidence": [
+          "System design or SOP describing pre-correction verification steps",
+          "Workflow configuration/screenshots showing verification required before correction",
+          "Sample audit logs showing verification outcome recorded prior to data change",
+          "Access control matrix for roles permitted to approve/execute personal information corrections"
+        ]
+      },
+      {
+        "internal_rule_id": "IRM-059",
+        "source_rule_id": "RULE-059",
+        "source_rule_type": "procedural",
+        "audience": "RiskExecutiveLLM",
+        "statement": "IF an agency collects, uses, or discloses personal information to assist Australian citizens who are in distress overseas (including detention, victim of crime, repatriation, or crisis/emergency response) THEN Inherent Risk is Medium",
+        "Rules": "Agency processes personal information to assist distressed Australian citizens overseas (detention, victim of crime, repatriation, crisis/emergency response)",
+        "InherentRisk": "Medium",
+        "Impact": "Medium",
+        "Likelihood": "Medium",
+        "rationale": "Permitted processing of personal information in high-sensitivity contexts (distress/crisis overseas) increases privacy and disclosure risk despite being allowed for assistance purposes.",
+        "source_clause_refs": [
+          "Permitted general situation (Arrangements Order)"
+        ],
+        "controls": [
+          "Restrict processing purpose to assistance for distressed Australians overseas",
+          "Apply need-to-know access controls and role-based access",
+          "Recordkeeping/audit logging of collection, use, and disclosures",
+          "Data minimisation and secure transmission for overseas disclosures",
+          "Retention limits aligned to assistance case closure"
+        ],
+        "evidence": [
+          "Case records demonstrating the individual is an Australian citizen in distress overseas",
+          "Documented purpose for collection/use/disclosure tied to assistance activity",
+          "Access control configuration and user access reviews",
+          "Audit logs of disclosures (recipient, date/time, data elements)",
+          "Data handling procedures for crisis/emergency response scenarios"
+        ]
+      },
+      {
+        "internal_rule_id": "IRM-060",
+        "source_rule_id": "RULE-060",
+        "source_rule_type": "procedural",
+        "audience": "RiskExecutiveLLM",
+        "statement": "IF the application collects personal information from accidentally dumped files or from lost/left-unattended electronic devices THEN Inherent Risk is High",
+        "Rules": "Application collects personal information sourced from accidentally dumped files or from lost or left-unattended electronic devices",
+        "InherentRisk": "High",
+        "Impact": "High",
+        "Likelihood": "Medium",
+        "rationale": "Collection of personal information from unintended sources (accidental dumps, lost/unattended devices) creates severe privacy and regulatory exposure; such data may be encountered through operational processes, making occurrence plausible without strong controls.",
+        "source_clause_refs": [
+          "3.63"
+        ],
+        "controls": [
+          "Data intake/source validation controls to prevent ingestion of data from accidental dumps or found devices",
+          "Incident handling procedures for found devices and unintended data disclosures",
+          "Access controls and segregation to restrict processing of unverified data sources",
+          "Employee awareness/training on handling found devices and unexpected data"
+        ],
+        "evidence": [
+          "Data source inventory and approved data intake list",
+          "Technical controls/configuration demonstrating blocked ingestion from removable media/unverified sources",
+          "Incident response/runbook for found devices and accidental data receipt",
+          "Training records covering handling of found devices and unintended data"
+        ]
+      }
+    ]
+  }
+}

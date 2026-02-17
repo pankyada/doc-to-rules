@@ -25,6 +25,7 @@ from rich.logging import RichHandler
 from policy_analyzer.agents.graph import run_pipeline
 from policy_analyzer.config import Settings
 from policy_analyzer.export.writers import (
+    write_html,
     write_internal_rules_json,
     write_json,
     write_markdown,
@@ -259,6 +260,9 @@ def analyze(
 
     md_path = write_markdown(output_dir, source, rules, enrichments, lexical_units, internal_rules)
     console.print(f"  Markdown:      {md_path}")
+
+    html_path = write_html(output_dir, source, rules, enrichments, lexical_units, internal_rules)
+    console.print(f"  HTML:          {html_path}")
 
     console.print("\n[bold green]Done.[/bold green]")
 
